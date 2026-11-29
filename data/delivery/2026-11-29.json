@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-29",
+  "delivered": {
+    "企业微信": "2026-11-29T15:51:10.344207+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-11-29",
+    "text": "技术雷达 · 2026-11-29\n\n关注精选命中：5 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：Marvisak/VIctory\n\nAn attempt at running GTA VI on PC\n\nhttps://github.com/Marvisak/VIctory\n\n开源发现：erkamyaman/rust-anything\n\nRewrite your app in Rust, piece by piece, checked against the original at every step.\n\nhttps://github.com/erkamyaman/rust-anything\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-11-29.html",
+    "brief": {
+      "date": "2026-11-29",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-11-29.html",
+      "repos": [
+        {
+          "name": "Marvisak/VIctory",
+          "url": "https://github.com/Marvisak/VIctory",
+          "description": "An attempt at running GTA VI on PC",
+          "stars": 14303,
+          "forks": 2587,
+          "language": "Rust"
+        },
+        {
+          "name": "erkamyaman/rust-anything",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+          "stars": 11426,
+          "forks": 949,
+          "language": "Rust"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        5,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
