@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "Marvisak/VIctory",
+        "url": "https://github.com/Marvisak/VIctory",
+        "description": "An attempt at running GTA VI on PC",
+        "stars": 14303,
+        "forks": 2587,
+        "language": "Rust"
+      },
+      {
+        "name": "erkamyaman/rust-anything",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+        "stars": 11426,
+        "forks": 949,
+        "language": "Rust"
+      },
+      {
+        "name": "xcl-dev/xcl",
+        "url": "https://github.com/xcl-dev/xcl",
+        "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+        "stars": 8846,
+        "forks": 1239,
+        "language": "Rust"
+      },
+      {
+        "name": "trustno1-coder/VIctory-NVIDIA",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+        "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+        "stars": 8466,
+        "forks": 2691,
+        "language": "Rust"
+      },
+      {
+        "name": "4lwayz/portwatch-vi",
+        "url": "https://github.com/4lwayz/portwatch-vi",
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "stars": 7522,
+        "forks": 231,
+        "language": "JavaScript"
+      },
+      {
+        "name": "EL4CTEO/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+        "stars": 4837,
+        "forks": 358,
+        "language": "Rust"
+      },
+      {
+        "name": "AFK-surf/xnulinux",
+        "url": "https://github.com/AFK-surf/xnulinux",
+        "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+        "stars": 4733,
+        "forks": 249,
+        "language": "C"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "stars": 3487,
+        "forks": 538,
+        "language": "Assembly"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "score": 341,
+        "comments": 166,
+        "discuss_url": "https://news.ycombinator.com/item?id=50686688"
+      },
+      {
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "score": 80,
+        "comments": 21,
+        "discuss_url": "https://news.ycombinator.com/item?id=50687448"
+      },
+      {
+        "title": "Your family should have a shared two-factor authentication code",
+        "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+        "score": 61,
+        "comments": 17,
+        "discuss_url": "https://news.ycombinator.com/item?id=50687538"
+      },
+      {
+        "title": "Google account banned due to Gemini usage",
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "score": 254,
+        "comments": 151,
+        "discuss_url": "https://news.ycombinator.com/item?id=50687973"
+      },
+      {
+        "title": "Disk Utility needs loving care and attention",
+        "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+        "score": 81,
+        "comments": 31,
+        "discuss_url": "https://news.ycombinator.com/item?id=50678153"
+      },
+      {
+        "title": "Show HN: A free online PDF editor that runs in the browser",
+        "url": "https://pdfbop.com/",
+        "score": 16,
+        "comments": 8,
+        "discuss_url": "https://news.ycombinator.com/item?id=50688015"
+      },
+      {
+        "title": "An exhaustive review of design tool hover areas",
+        "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+        "score": 41,
+        "comments": 8,
+        "discuss_url": "https://news.ycombinator.com/item?id=50678242"
+      },
+      {
+        "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "url": "https://arxiv.org/abs/2609.37693",
+        "score": 166,
+        "comments": 51,
+        "discuss_url": "https://news.ycombinator.com/item?id=50685643"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-f9g9-wjj3-9jp3",
+        "cve_id": "CVE-2026-138280",
+        "summary": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-f9g9-wjj3-9jp3"
+      },
+      {
+        "ghsa_id": "GHSA-vcpp-gg6g-rp8c",
+        "cve_id": "CVE-2026-138278",
+        "summary": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-vcpp-gg6g-rp8c"
+      },
+      {
+        "ghsa_id": "GHSA-4cf9-9v89-p9v5",
+        "cve_id": "CVE-2026-138378",
+        "summary": "react-native-pure-jwt before 3.1.1 on Android contains a signature verification bypass...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-4cf9-9v89-p9v5"
+      },
+      {
+        "ghsa_id": "GHSA-p68h-rwqv-3fwx",
+        "cve_id": "CVE-2026-138279",
+        "summary": "A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-p68h-rwqv-3fwx"
+      },
+      {
+        "ghsa_id": "GHSA-w7x5-fp7h-hm5p",
+        "cve_id": "CVE-2026-138274",
+        "summary": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-w7x5-fp7h-hm5p"
+      },
+      {
+        "ghsa_id": "GHSA-m632-2cjx-h747",
+        "cve_id": "CVE-2026-138227",
+        "summary": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-m632-2cjx-h747"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-11-29",
+  "text": "技术雷达 · 2026-11-29\n\n开源精选：Marvisak/VIctory\n\nAn attempt at running GTA VI on PC\n\n今日热议：Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token\n\n安全关注：GHSA-f9g9-wjj3-9jp3 A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-11-29.html",
+  "brief": {
+    "date": "2026-11-29",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-11-29.html",
+    "repos": [
+      {
+        "name": "Marvisak/VIctory",
+        "url": "https://github.com/Marvisak/VIctory",
+        "description": "An attempt at running GTA VI on PC",
+        "stars": 14303,
+        "forks": 2587,
+        "language": "Rust"
+      },
+      {
+        "name": "erkamyaman/rust-anything",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+        "stars": 11426,
+        "forks": 949,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "score": 341,
+        "comments": 166,
+        "discuss_url": "https://news.ycombinator.com/item?id=50686688"
+      },
+      {
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "score": 80,
+        "comments": 21,
+        "discuss_url": "https://news.ycombinator.com/item?id=50687448"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-f9g9-wjj3-9jp3",
+        "cve_id": "CVE-2026-138280",
+        "summary": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-f9g9-wjj3-9jp3"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
