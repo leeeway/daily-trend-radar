@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-30",
+  "delivered": {
+    "企业微信": "2026-11-30T07:15:42.672115+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-11-30",
+    "text": "技术雷达 · 2026-11-30\n\n关注精选命中：6 个开源项目 / 1 条热议 / 0 条安全公告\n\n开源发现：Marvisak/VIctory\n\nAn attempt at running GTA VI on PC\n\nhttps://github.com/Marvisak/VIctory\n\n开源发现：trustno1-coder/VIctory-NVIDIA\n\nVIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x…\n\nhttps://github.com/trustno1-coder/VIctory-NVIDIA\n\n开发者热议：The state of Rust allocators in 2026: stabilised\n\nhttps://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-11-30.html",
+    "brief": {
+      "date": "2026-11-30",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-11-30.html",
+      "repos": [
+        {
+          "name": "Marvisak/VIctory",
+          "url": "https://github.com/Marvisak/VIctory",
+          "description": "An attempt at running GTA VI on PC",
+          "stars": 14468,
+          "forks": 2666,
+          "language": "Rust"
+        },
+        {
+          "name": "trustno1-coder/VIctory-NVIDIA",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+          "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+          "stars": 9848,
+          "forks": 3009,
+          "language": "Rust"
+        }
+      ],
+      "stories": [
+        {
+          "title": "The state of Rust allocators in 2026: stabilised",
+          "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+          "score": 25,
+          "comments": 0,
+          "discuss_url": "https://news.ycombinator.com/item?id=50676130"
+        }
+      ],
+      "advisories": [],
+      "counts": [
+        6,
+        1,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
