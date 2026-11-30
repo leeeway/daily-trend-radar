@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-01",
+  "status": "complete",
+  "completed_at": "2026-11-30T19:42:53.192241+00:00",
+  "run_url": "https://github.com/leeeway/daily-trend-radar/actions/runs/46498129737",
+  "delivered_channels": [
+    "企业微信"
+  ],
+  "skipped_channels": {}
+}
