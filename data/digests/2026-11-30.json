@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "Marvisak/VIctory",
+        "url": "https://github.com/Marvisak/VIctory",
+        "description": "An attempt at running GTA VI on PC",
+        "stars": 14468,
+        "forks": 2666,
+        "language": "Rust"
+      },
+      {
+        "name": "trustno1-coder/VIctory-NVIDIA",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+        "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+        "stars": 9848,
+        "forks": 3009,
+        "language": "Rust"
+      },
+      {
+        "name": "xcl-dev/xcl",
+        "url": "https://github.com/xcl-dev/xcl",
+        "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+        "stars": 8894,
+        "forks": 1248,
+        "language": "Rust"
+      },
+      {
+        "name": "4lwayz/portwatch-vi",
+        "url": "https://github.com/4lwayz/portwatch-vi",
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "stars": 7759,
+        "forks": 240,
+        "language": "JavaScript"
+      },
+      {
+        "name": "EL4CTEO/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+        "stars": 4984,
+        "forks": 372,
+        "language": "Rust"
+      },
+      {
+        "name": "AFK-surf/xnulinux",
+        "url": "https://github.com/AFK-surf/xnulinux",
+        "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+        "stars": 4786,
+        "forks": 255,
+        "language": "C"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "stars": 3842,
+        "forks": 597,
+        "language": "Python"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+        "stars": 3824,
+        "forks": 585,
+        "language": "TypeScript"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+        "score": 126,
+        "comments": 59,
+        "discuss_url": "https://news.ycombinator.com/item?id=50695539"
+      },
+      {
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "score": 300,
+        "comments": 126,
+        "discuss_url": "https://news.ycombinator.com/item?id=50693649"
+      },
+      {
+        "title": "The state of Rust allocators in 2026: stabilised",
+        "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+        "score": 25,
+        "comments": 0,
+        "discuss_url": "https://news.ycombinator.com/item?id=50676130"
+      },
+      {
+        "title": "Post-quantum encryption adoption",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "score": 212,
+        "comments": 93,
+        "discuss_url": "https://news.ycombinator.com/item?id=50693569"
+      },
+      {
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "score": 377,
+        "comments": 89,
+        "discuss_url": "https://news.ycombinator.com/item?id=50689816"
+      },
+      {
+        "title": "Self-hosted software development factory",
+        "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+        "score": 131,
+        "comments": 54,
+        "discuss_url": "https://news.ycombinator.com/item?id=50693617"
+      },
+      {
+        "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+        "url": "https://health.clevelandclinic.org/ozempic-babies",
+        "score": 135,
+        "comments": 93,
+        "discuss_url": "https://news.ycombinator.com/item?id=50693701"
+      },
+      {
+        "title": "Historic Great Lakes Bulker Departs for Boneyard",
+        "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+        "score": 15,
+        "comments": 2,
+        "discuss_url": "https://news.ycombinator.com/item?id=50673375"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-5mh7-fpf4-wchv",
+        "cve_id": "CVE-2026-138391",
+        "summary": "A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5mh7-fpf4-wchv"
+      },
+      {
+        "ghsa_id": "GHSA-gwcr-8v9x-v65m",
+        "cve_id": "CVE-2026-138366",
+        "summary": "A vulnerability was determined in D-Link R18 A1 1.20.B01. This impacts the function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-gwcr-8v9x-v65m"
+      },
+      {
+        "ghsa_id": "GHSA-v95p-785q-27qr",
+        "cve_id": "CVE-2026-138365",
+        "summary": "A vulnerability was found in D-Link R18 A1 1.20.B01. This affects the function is_session_valid...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-v95p-785q-27qr"
+      },
+      {
+        "ghsa_id": "GHSA-6cj4-94c8-6mfh",
+        "cve_id": "CVE-2026-138362",
+        "summary": "A vulnerability was detected in D-Link R18 A1 1.20.B01. Impacted is the function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6cj4-94c8-6mfh"
+      },
+      {
+        "ghsa_id": "GHSA-gr5v-vccm-hrxm",
+        "cve_id": "CVE-2026-138361",
+        "summary": "A security vulnerability has been detected in D-Link R18 1.20.B01. This issue affects the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-gr5v-vccm-hrxm"
+      },
+      {
+        "ghsa_id": "GHSA-crpm-cwq3-q3q2",
+        "cve_id": "CVE-2026-138355",
+        "summary": "A vulnerability has been found in D-Link R95 1.04B04Beta. This impacts the function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-crpm-cwq3-q3q2"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-11-30",
+  "text": "技术雷达 · 2026-11-30\n\n开源精选：Marvisak/VIctory\n\nAn attempt at running GTA VI on PC\n\n今日热议：Sudoku's Hidden Rule\n\n安全关注：GHSA-5mh7-fpf4-wchv A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-11-30.html",
+  "brief": {
+    "date": "2026-11-30",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-11-30.html",
+    "repos": [
+      {
+        "name": "Marvisak/VIctory",
+        "url": "https://github.com/Marvisak/VIctory",
+        "description": "An attempt at running GTA VI on PC",
+        "stars": 14468,
+        "forks": 2666,
+        "language": "Rust"
+      },
+      {
+        "name": "trustno1-coder/VIctory-NVIDIA",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+        "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+        "stars": 9848,
+        "forks": 3009,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+        "score": 126,
+        "comments": 59,
+        "discuss_url": "https://news.ycombinator.com/item?id=50695539"
+      },
+      {
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "score": 300,
+        "comments": 126,
+        "discuss_url": "https://news.ycombinator.com/item?id=50693649"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-5mh7-fpf4-wchv",
+        "cve_id": "CVE-2026-138391",
+        "summary": "A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5mh7-fpf4-wchv"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
