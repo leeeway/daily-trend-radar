@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "xcl-dev/xcl",
+        "url": "https://github.com/xcl-dev/xcl",
+        "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+        "stars": 8970,
+        "forks": 1240,
+        "language": "Rust"
+      },
+      {
+        "name": "4lwayz/portwatch-vi",
+        "url": "https://github.com/4lwayz/portwatch-vi",
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "stars": 8088,
+        "forks": 244,
+        "language": "JavaScript"
+      },
+      {
+        "name": "EL4CTEO/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+        "stars": 5337,
+        "forks": 401,
+        "language": "Rust"
+      },
+      {
+        "name": "AFK-surf/xnulinux",
+        "url": "https://github.com/AFK-surf/xnulinux",
+        "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+        "stars": 4943,
+        "forks": 270,
+        "language": "C"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "stars": 4618,
+        "forks": 705,
+        "language": "TypeScript"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "stars": 4610,
+        "forks": 719,
+        "language": "Assembly"
+      },
+      {
+        "name": "ProjectLeonida/mandy",
+        "url": "https://github.com/ProjectLeonida/mandy",
+        "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+        "stars": 4532,
+        "forks": 967,
+        "language": "Python"
+      },
+      {
+        "name": "Reukix/Reloc",
+        "url": "https://github.com/Reukix/Reloc",
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "stars": 4519,
+        "forks": 1262,
+        "language": "Swift"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "score": 1102,
+        "comments": 448,
+        "discuss_url": "https://news.ycombinator.com/item?id=50718402"
+      },
+      {
+        "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+        "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+        "score": 67,
+        "comments": 18,
+        "discuss_url": "https://news.ycombinator.com/item?id=50723511"
+      },
+      {
+        "title": "Advent of Code 2026",
+        "url": "https://adventofcode.com/",
+        "score": 412,
+        "comments": 529,
+        "discuss_url": "https://news.ycombinator.com/item?id=50698717"
+      },
+      {
+        "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+        "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+        "score": 166,
+        "comments": 43,
+        "discuss_url": "https://news.ycombinator.com/item?id=50720734"
+      },
+      {
+        "title": "Repository Is Maintained by the New Official Heretic Community",
+        "url": "https://github.com/Vinay-Umrethe/heretic",
+        "score": 11,
+        "comments": 0,
+        "discuss_url": "https://news.ycombinator.com/item?id=50724245"
+      },
+      {
+        "title": "Ty 1.0: Fast Python type checker and language server",
+        "url": "https://astral.sh/blog/ty-1.0",
+        "score": 481,
+        "comments": 116,
+        "discuss_url": "https://news.ycombinator.com/item?id=50717444"
+      },
+      {
+        "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+        "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+        "score": 113,
+        "comments": 60,
+        "discuss_url": "https://news.ycombinator.com/item?id=50718594"
+      },
+      {
+        "title": "ATProto's private data protocol is now in beta",
+        "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+        "score": 256,
+        "comments": 114,
+        "discuss_url": "https://news.ycombinator.com/item?id=50719485"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-qr95-vmg8-3gg2",
+        "cve_id": "CVE-2026-118856",
+        "summary": "Semtech\nAOS trusts root certificates that chain to eight eMudhra intermediate\ncertificate...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qr95-vmg8-3gg2"
+      },
+      {
+        "ghsa_id": "GHSA-g6vw-c6rx-j9ph",
+        "cve_id": "CVE-2026-85259",
+        "summary": "A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-g6vw-c6rx-j9ph"
+      },
+      {
+        "ghsa_id": "GHSA-cpch-5rc6-2675",
+        "cve_id": "CVE-2026-59024",
+        "summary": "In impeg2d_dec_i_mb_params of impeg2d_i_pic.c, there is a possible out-of-bounds write due to a...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-cpch-5rc6-2675"
+      },
+      {
+        "ghsa_id": "GHSA-3x5p-rgpp-q259",
+        "cve_id": "CVE-2026-113880",
+        "summary": "An out-of-bounds write in the illumos NFS server allows a remote attacker to corrupt kernel...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-3x5p-rgpp-q259"
+      },
+      {
+        "ghsa_id": "GHSA-h5cw-929v-6vqf",
+        "cve_id": "CVE-2026-58982",
+        "summary": "In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permission bypass due to a...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-h5cw-929v-6vqf"
+      },
+      {
+        "ghsa_id": "GHSA-fqgq-7w4f-8mg9",
+        "cve_id": "CVE-2026-58983",
+        "summary": "In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permission bypass due to a...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-fqgq-7w4f-8mg9"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-02",
+  "text": "技术雷达 · 2026-12-02\n\n开源精选：xcl-dev/xcl\n\nXbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries\n\n今日热议：Amazon Ergo: A fast, cost-effective open-weights model\n\n安全关注：GHSA-qr95-vmg8-3gg2 Semtech\nAOS trusts root certificates that chain to eight eMudhra intermediate\ncertificate...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-02.html",
+  "brief": {
+    "date": "2026-12-02",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-02.html",
+    "repos": [
+      {
+        "name": "xcl-dev/xcl",
+        "url": "https://github.com/xcl-dev/xcl",
+        "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+        "stars": 8970,
+        "forks": 1240,
+        "language": "Rust"
+      },
+      {
+        "name": "4lwayz/portwatch-vi",
+        "url": "https://github.com/4lwayz/portwatch-vi",
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "stars": 8088,
+        "forks": 244,
+        "language": "JavaScript"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "score": 1102,
+        "comments": 448,
+        "discuss_url": "https://news.ycombinator.com/item?id=50718402"
+      },
+      {
+        "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+        "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+        "score": 67,
+        "comments": 18,
+        "discuss_url": "https://news.ycombinator.com/item?id=50723511"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-qr95-vmg8-3gg2",
+        "cve_id": "CVE-2026-118856",
+        "summary": "Semtech\nAOS trusts root certificates that chain to eight eMudhra intermediate\ncertificate...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qr95-vmg8-3gg2"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
