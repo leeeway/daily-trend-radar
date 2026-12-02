@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-02",
+  "delivered": {
+    "企业微信": "2026-12-02T03:31:01.752373+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-02",
+    "text": "技术雷达 · 2026-12-02\n\n关注精选命中：4 个开源项目 / 1 条热议 / 1 条安全公告\n\n开源发现：xcl-dev/xcl\n\nXbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL\n\nhttps://github.com/xcl-dev/xcl\n\n开源发现：EL4CTEO/fast-anything\n\nDon't rewrite it in Rust.\n\nhttps://github.com/EL4CTEO/fast-anything\n\n开发者热议：Ty 1.0: Fast Python type checker and language server\n\nhttps://astral.sh/blog/ty-1.0\n\n安全提醒：GHSA-qr95-vmg8-3gg2\n\nSemtech AOS trusts root certificates that chain to eight eMudhra intermediate certificate...\n\nhttps://github.com/advisories/GHSA-qr95-vmg8-3gg2\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-02.html",
+    "brief": {
+      "date": "2026-12-02",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-02.html",
+      "repos": [
+        {
+          "name": "xcl-dev/xcl",
+          "url": "https://github.com/xcl-dev/xcl",
+          "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+          "stars": 8970,
+          "forks": 1240,
+          "language": "Rust"
+        },
+        {
+          "name": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+          "stars": 5337,
+          "forks": 401,
+          "language": "Rust"
+        }
+      ],
+      "stories": [
+        {
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "score": 481,
+          "comments": 116,
+          "discuss_url": "https://news.ycombinator.com/item?id=50717444"
+        }
+      ],
+      "advisories": [
+        {
+          "ghsa_id": "GHSA-qr95-vmg8-3gg2",
+          "cve_id": "CVE-2026-118856",
+          "summary": "Semtech\nAOS trusts root certificates that chain to eight eMudhra intermediate\ncertificate...",
+          "severity": "CRITICAL",
+          "url": "https://github.com/advisories/GHSA-qr95-vmg8-3gg2"
+        }
+      ],
+      "counts": [
+        4,
+        1,
+        1
+      ],
+      "personalized": true
+    }
+  }
+}
