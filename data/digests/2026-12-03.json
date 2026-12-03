@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "xcl-dev/xcl",
+        "url": "https://github.com/xcl-dev/xcl",
+        "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+        "stars": 9068,
+        "forks": 1243,
+        "language": "Rust"
+      },
+      {
+        "name": "4lwayz/portwatch-vi",
+        "url": "https://github.com/4lwayz/portwatch-vi",
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "stars": 8232,
+        "forks": 248,
+        "language": "JavaScript"
+      },
+      {
+        "name": "QuixiAI/nvdriver",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 5879,
+        "forks": 767,
+        "language": "Rust"
+      },
+      {
+        "name": "EL4CTEO/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+        "stars": 5618,
+        "forks": 435,
+        "language": "Rust"
+      },
+      {
+        "name": "AFK-surf/xnulinux",
+        "url": "https://github.com/AFK-surf/xnulinux",
+        "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+        "stars": 5293,
+        "forks": 298,
+        "language": "C"
+      },
+      {
+        "name": "ProjectLeonida/mandy",
+        "url": "https://github.com/ProjectLeonida/mandy",
+        "description": "A port interface for running Xbox games on PC",
+        "stars": 5252,
+        "forks": 1153,
+        "language": "Python"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "stars": 5232,
+        "forks": 808,
+        "language": "Assembly"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "stars": 5064,
+        "forks": 768,
+        "language": "TypeScript"
+      }
+    ],
+    "stories": [
+      {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "score": 2119,
+        "comments": 1043,
+        "discuss_url": "https://news.ycombinator.com/item?id=50730738"
+      },
+      {
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "score": 725,
+        "comments": 155,
+        "discuss_url": "https://news.ycombinator.com/item?id=50736464"
+      },
+      {
+        "title": "What to Make of the NSA Advisory",
+        "url": "https://words.filippo.io/nsa-advisory/",
+        "score": 833,
+        "comments": 230,
+        "discuss_url": "https://news.ycombinator.com/item?id=50734452"
+      },
+      {
+        "title": "Agent harnesses need their eBPF",
+        "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "score": 113,
+        "comments": 27,
+        "discuss_url": "https://news.ycombinator.com/item?id=50740535"
+      },
+      {
+        "title": "The E-ink Computing Challenge",
+        "url": "https://riddle.press/the-e-ink-computing-challenge/",
+        "score": 142,
+        "comments": 52,
+        "discuss_url": "https://news.ycombinator.com/item?id=50705804"
+      },
+      {
+        "title": "The end of freelance web development",
+        "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "score": 474,
+        "comments": 408,
+        "discuss_url": "https://news.ycombinator.com/item?id=50732864"
+      },
+      {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "score": 268,
+        "comments": 196,
+        "discuss_url": "https://news.ycombinator.com/item?id=50740554"
+      },
+      {
+        "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+        "url": "https://jiga.io/about-us/",
+        "score": 1,
+        "comments": 0,
+        "discuss_url": "https://news.ycombinator.com/item?id=50741799"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-84mj-mrwp-ghg9",
+        "cve_id": "CVE-2026-125618",
+        "summary": "IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-84mj-mrwp-ghg9"
+      },
+      {
+        "ghsa_id": "GHSA-73mg-prh6-36jg",
+        "cve_id": "CVE-2026-115550",
+        "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-73mg-prh6-36jg"
+      },
+      {
+        "ghsa_id": "GHSA-6cj5-r8vx-4r7c",
+        "cve_id": "CVE-2026-115555",
+        "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6cj5-r8vx-4r7c"
+      },
+      {
+        "ghsa_id": "GHSA-mqp9-4rpc-r8xj",
+        "cve_id": "CVE-2026-119356",
+        "summary": "IBM Concert 1.0 through 3.0.1.1 could allow a remote attacker to bypass security restrictions due...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-mqp9-4rpc-r8xj"
+      },
+      {
+        "ghsa_id": "GHSA-46qc-jmvh-qp28",
+        "cve_id": "CVE-2026-13136",
+        "summary": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-46qc-jmvh-qp28"
+      },
+      {
+        "ghsa_id": "GHSA-fx28-rg7j-xfv9",
+        "cve_id": "CVE-2026-75119",
+        "summary": "IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute arbitrary CL...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-fx28-rg7j-xfv9"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-03",
+  "text": "技术雷达 · 2026-12-03\n\n开源精选：xcl-dev/xcl\n\nXbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries\n\n今日热议：NSA advises immediate transition to post-quantum cryptography\n\n安全关注：GHSA-84mj-mrwp-ghg9 IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-03.html",
+  "brief": {
+    "date": "2026-12-03",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-03.html",
+    "repos": [
+      {
+        "name": "xcl-dev/xcl",
+        "url": "https://github.com/xcl-dev/xcl",
+        "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+        "stars": 9068,
+        "forks": 1243,
+        "language": "Rust"
+      },
+      {
+        "name": "4lwayz/portwatch-vi",
+        "url": "https://github.com/4lwayz/portwatch-vi",
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "stars": 8232,
+        "forks": 248,
+        "language": "JavaScript"
+      }
+    ],
+    "stories": [
+      {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "score": 2119,
+        "comments": 1043,
+        "discuss_url": "https://news.ycombinator.com/item?id=50730738"
+      },
+      {
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "score": 725,
+        "comments": 155,
+        "discuss_url": "https://news.ycombinator.com/item?id=50736464"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-84mj-mrwp-ghg9",
+        "cve_id": "CVE-2026-125618",
+        "summary": "IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-84mj-mrwp-ghg9"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
