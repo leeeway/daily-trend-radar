@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-03",
+  "delivered": {
+    "企业微信": "2026-12-03T08:11:58.907373+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-03",
+    "text": "技术雷达 · 2026-12-03\n\n关注精选命中：5 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：xcl-dev/xcl\n\nXbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL\n\nhttps://github.com/xcl-dev/xcl\n\n开源发现：QuixiAI/nvdriver\n\n暂无项目描述\n\nhttps://github.com/QuixiAI/nvdriver\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-03.html",
+    "brief": {
+      "date": "2026-12-03",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-03.html",
+      "repos": [
+        {
+          "name": "xcl-dev/xcl",
+          "url": "https://github.com/xcl-dev/xcl",
+          "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+          "stars": 9068,
+          "forks": 1243,
+          "language": "Rust"
+        },
+        {
+          "name": "QuixiAI/nvdriver",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "description": "暂无项目描述",
+          "stars": 5879,
+          "forks": 767,
+          "language": "Rust"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        5,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
