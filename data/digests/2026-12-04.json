@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "4lwayz/portwatch-vi",
+        "url": "https://github.com/4lwayz/portwatch-vi",
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "stars": 8381,
+        "forks": 254,
+        "language": "JavaScript"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 6420,
+        "forks": 835,
+        "language": "Rust"
+      },
+      {
+        "name": "EL4CTEO/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+        "stars": 6065,
+        "forks": 475,
+        "language": "Rust"
+      },
+      {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 5960,
+        "forks": 475,
+        "language": "Rust"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "stars": 5624,
+        "forks": 849,
+        "language": "Assembly"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "stars": 5308,
+        "forks": 805,
+        "language": "TypeScript"
+      },
+      {
+        "name": "Reukix/Reloc",
+        "url": "https://github.com/Reukix/Reloc",
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "stars": 4789,
+        "forks": 1374,
+        "language": "Swift"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 4426,
+        "forks": 419,
+        "language": "Python"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "score": 85,
+        "comments": 31,
+        "discuss_url": "https://news.ycombinator.com/item?id=50756729"
+      },
+      {
+        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+        "score": 64,
+        "comments": 2,
+        "discuss_url": "https://news.ycombinator.com/item?id=50756380"
+      },
+      {
+        "title": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "score": 425,
+        "comments": 234,
+        "discuss_url": "https://news.ycombinator.com/item?id=50754860"
+      },
+      {
+        "title": "How far behind are open-weight models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "score": 618,
+        "comments": 494,
+        "discuss_url": "https://news.ycombinator.com/item?id=50748168"
+      },
+      {
+        "title": "Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 525,
+        "comments": 108,
+        "discuss_url": "https://news.ycombinator.com/item?id=50755448"
+      },
+      {
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "score": 289,
+        "comments": 61,
+        "discuss_url": "https://news.ycombinator.com/item?id=50751970"
+      },
+      {
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "score": 808,
+        "comments": 270,
+        "discuss_url": "https://news.ycombinator.com/item?id=50749139"
+      },
+      {
+        "title": "Cloudflare will be fully post-quantum in 2027",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "score": 814,
+        "comments": 420,
+        "discuss_url": "https://news.ycombinator.com/item?id=50744609"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-qwcm-wc76-crjr",
+        "cve_id": "CVE-2026-105104",
+        "summary": "Use of hard-coded credentials in Elinktek UZ801 4G LTE USB Dongle firmware...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qwcm-wc76-crjr"
+      },
+      {
+        "ghsa_id": "GHSA-qqmq-g6p8-m65q",
+        "cve_id": "CVE-2026-105103",
+        "summary": "A backdoor in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qqmq-g6p8-m65q"
+      },
+      {
+        "ghsa_id": "GHSA-jf9c-vqg3-xp7v",
+        "cve_id": "CVE-2026-144598",
+        "summary": "Homebox 0.22.0-rc.2 through 0.27.1 contains an authentication bypass vulnerability in UserService...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-jf9c-vqg3-xp7v"
+      },
+      {
+        "ghsa_id": "GHSA-5w8h-vp7w-pmmw",
+        "cve_id": "CVE-2026-144579",
+        "summary": "curl_cffi 0.15.0 through 0.17.0 contains a server-side request forgery protection bypass in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5w8h-vp7w-pmmw"
+      },
+      {
+        "ghsa_id": "GHSA-4p49-pvv3-2qqr",
+        "cve_id": "CVE-2026-141488",
+        "summary": "The AIDB MCP endpoint (edb-endpoints) in AIDB 7.7.0 through 7.8.0 authenticates HTTP Basic...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-4p49-pvv3-2qqr"
+      },
+      {
+        "ghsa_id": "GHSA-x3w5-fc72-3rr5",
+        "cve_id": "CVE-2026-144500",
+        "summary": "ASN1SCC before 4.7.0.1 contains a buffer overflow vulnerability in Xer_DecodePrimitiveElement()...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-x3w5-fc72-3rr5"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-04",
+  "text": "技术雷达 · 2026-12-04\n\n开源精选：4lwayz/portwatch-vi\n\nDoes GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.\n\n今日热议：Keeping HTTPS Connections Safe in Chrome\n\n安全关注：GHSA-qwcm-wc76-crjr Use of hard-coded credentials in Elinktek UZ801 4G LTE USB Dongle firmware...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-04.html",
+  "brief": {
+    "date": "2026-12-04",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-04.html",
+    "repos": [
+      {
+        "name": "4lwayz/portwatch-vi",
+        "url": "https://github.com/4lwayz/portwatch-vi",
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "stars": 8381,
+        "forks": 254,
+        "language": "JavaScript"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 6420,
+        "forks": 835,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "score": 85,
+        "comments": 31,
+        "discuss_url": "https://news.ycombinator.com/item?id=50756729"
+      },
+      {
+        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+        "score": 64,
+        "comments": 2,
+        "discuss_url": "https://news.ycombinator.com/item?id=50756380"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-qwcm-wc76-crjr",
+        "cve_id": "CVE-2026-105104",
+        "summary": "Use of hard-coded credentials in Elinktek UZ801 4G LTE USB Dongle firmware...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qwcm-wc76-crjr"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
