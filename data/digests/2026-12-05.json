@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 7387,
+        "forks": 603,
+        "language": "Rust"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 6608,
+        "forks": 856,
+        "language": "Rust"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "stars": 5792,
+        "forks": 861,
+        "language": "Assembly"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "stars": 5440,
+        "forks": 838,
+        "language": "TypeScript"
+      },
+      {
+        "name": "Reukix/Reloc",
+        "url": "https://github.com/Reukix/Reloc",
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "stars": 4839,
+        "forks": 1403,
+        "language": "Swift"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 4520,
+        "forks": 426,
+        "language": "Python"
+      },
+      {
+        "name": "DeadInternetStudios/100x-engineer-skill",
+        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+        "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+        "stars": 4225,
+        "forks": 413,
+        "language": "JavaScript"
+      },
+      {
+        "name": "readmet3xt-lab/foxhound",
+        "url": "https://github.com/readmet3xt-lab/foxhound",
+        "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+        "stars": 3458,
+        "forks": 531,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "score": 420,
+        "comments": 274,
+        "discuss_url": "https://news.ycombinator.com/item?id=50762585"
+      },
+      {
+        "title": "Claude still falls for old jailbreak exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "score": 100,
+        "comments": 40,
+        "discuss_url": "https://news.ycombinator.com/item?id=50764475"
+      },
+      {
+        "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+        "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+        "score": 68,
+        "comments": 10,
+        "discuss_url": "https://news.ycombinator.com/item?id=50764364"
+      },
+      {
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "url": "https://cleanyour.tv",
+        "score": 190,
+        "comments": 84,
+        "discuss_url": "https://news.ycombinator.com/item?id=50762368"
+      },
+      {
+        "title": "Icewind Dale",
+        "url": "https://www.filfre.net/2026/12/icewind-dale/",
+        "score": 87,
+        "comments": 51,
+        "discuss_url": "https://news.ycombinator.com/item?id=50763626"
+      },
+      {
+        "title": "Our next chapter: Thunderbird Technologies Corporation",
+        "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+        "score": 33,
+        "comments": 1,
+        "discuss_url": "https://news.ycombinator.com/item?id=50764602"
+      },
+      {
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "url": "https://blesswrong.com",
+        "score": 92,
+        "comments": 56,
+        "discuss_url": "https://news.ycombinator.com/item?id=50764235"
+      },
+      {
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://github.com/weavon/weavon",
+        "score": 108,
+        "comments": 42,
+        "discuss_url": "https://news.ycombinator.com/item?id=50762625"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-cc9q-jj3c-vxv8",
+        "cve_id": "CVE-2026-145153",
+        "summary": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-cc9q-jj3c-vxv8"
+      },
+      {
+        "ghsa_id": "GHSA-33rw-5f8v-94v7",
+        "cve_id": "CVE-2026-145051",
+        "summary": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-33rw-5f8v-94v7"
+      },
+      {
+        "ghsa_id": "GHSA-gcvj-f6wp-x4rm",
+        "cve_id": "CVE-2026-145055",
+        "summary": "PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-gcvj-f6wp-x4rm"
+      },
+      {
+        "ghsa_id": "GHSA-fw7v-jc4x-5774",
+        "cve_id": "CVE-2026-145040",
+        "summary": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-fw7v-jc4x-5774"
+      },
+      {
+        "ghsa_id": "GHSA-j553-w9gf-528v",
+        "cve_id": "CVE-2026-145038",
+        "summary": "SiYuan 3.8.8-alpha.4 before 3.8.11 contains a stored cross-site scripting vulnerability because...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-j553-w9gf-528v"
+      },
+      {
+        "ghsa_id": "GHSA-wjvj-5wgq-gf25",
+        "cve_id": "CVE-2026-145039",
+        "summary": "SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability in the protyle asset...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-wjvj-5wgq-gf25"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-05",
+  "text": "技术雷达 · 2026-12-05\n\n开源精选：wrong-nebula/forma\n\nA 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server\n\n今日热议：Did AI rediscover a cryptographic attack NSA had known since 2015?\n\n安全关注：GHSA-cc9q-jj3c-vxv8 LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-05.html",
+  "brief": {
+    "date": "2026-12-05",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-05.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 7387,
+        "forks": 603,
+        "language": "Rust"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 6608,
+        "forks": 856,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "score": 420,
+        "comments": 274,
+        "discuss_url": "https://news.ycombinator.com/item?id=50762585"
+      },
+      {
+        "title": "Claude still falls for old jailbreak exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "score": 100,
+        "comments": 40,
+        "discuss_url": "https://news.ycombinator.com/item?id=50764475"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-cc9q-jj3c-vxv8",
+        "cve_id": "CVE-2026-145153",
+        "summary": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-cc9q-jj3c-vxv8"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
