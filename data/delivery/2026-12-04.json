@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-04",
+  "delivered": {
+    "企业微信": "2026-12-04T07:10:55.178922+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-04",
+    "text": "技术雷达 · 2026-12-04\n\n关注精选命中：5 个开源项目 / 1 条热议 / 0 条安全公告\n\n开源发现：nvdriver/nvdriver\n\n暂无项目描述\n\nhttps://github.com/nvdriver/nvdriver\n\n开源发现：EL4CTEO/fast-anything\n\nDon't rewrite it in Rust.\n\nhttps://github.com/EL4CTEO/fast-anything\n\n开发者热议：Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090\n\nhttps://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-04.html",
+    "brief": {
+      "date": "2026-12-04",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-04.html",
+      "repos": [
+        {
+          "name": "nvdriver/nvdriver",
+          "url": "https://github.com/nvdriver/nvdriver",
+          "description": "暂无项目描述",
+          "stars": 6420,
+          "forks": 835,
+          "language": "Rust"
+        },
+        {
+          "name": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+          "stars": 6065,
+          "forks": 475,
+          "language": "Rust"
+        }
+      ],
+      "stories": [
+        {
+          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "score": 289,
+          "comments": 61,
+          "discuss_url": "https://news.ycombinator.com/item?id=50751970"
+        }
+      ],
+      "advisories": [],
+      "counts": [
+        5,
+        1,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
