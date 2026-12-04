@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-05",
+  "delivered": {
+    "企业微信": "2026-12-04T19:26:23.725364+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-05",
+    "text": "技术雷达 · 2026-12-05\n\n关注精选命中：5 个开源项目 / 1 条热议 / 0 条安全公告\n\n开源发现：wrong-nebula/forma\n\nA 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server\n\nhttps://github.com/wrong-nebula/forma\n\n开源发现：nvdriver/nvdriver\n\n暂无项目描述\n\nhttps://github.com/nvdriver/nvdriver\n\n开发者热议：Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX\n\nhttps://github.com/weavon/weavon\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-05.html",
+    "brief": {
+      "date": "2026-12-05",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-05.html",
+      "repos": [
+        {
+          "name": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma",
+          "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+          "stars": 7387,
+          "forks": 603,
+          "language": "Rust"
+        },
+        {
+          "name": "nvdriver/nvdriver",
+          "url": "https://github.com/nvdriver/nvdriver",
+          "description": "暂无项目描述",
+          "stars": 6608,
+          "forks": 856,
+          "language": "Rust"
+        }
+      ],
+      "stories": [
+        {
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+          "url": "https://github.com/weavon/weavon",
+          "score": 108,
+          "comments": 42,
+          "discuss_url": "https://news.ycombinator.com/item?id=50762625"
+        }
+      ],
+      "advisories": [],
+      "counts": [
+        5,
+        1,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
