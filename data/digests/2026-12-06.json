@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 10257,
+        "forks": 810,
+        "language": "Rust"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 7137,
+        "forks": 920,
+        "language": "Rust"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+        "stars": 6193,
+        "forks": 914,
+        "language": "Assembly"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "stars": 5692,
+        "forks": 874,
+        "language": "TypeScript"
+      },
+      {
+        "name": "Reukix/Reloc",
+        "url": "https://github.com/Reukix/Reloc",
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "stars": 4937,
+        "forks": 1446,
+        "language": "Swift"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 4721,
+        "forks": 440,
+        "language": "Python"
+      },
+      {
+        "name": "DeadInternetStudios/100x-engineer-skill",
+        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+        "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+        "stars": 4533,
+        "forks": 423,
+        "language": "JavaScript"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stars": 3887,
+        "forks": 247,
+        "language": "C++"
+      }
+    ],
+    "stories": [
+      {
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "score": 150,
+        "comments": 35,
+        "discuss_url": "https://news.ycombinator.com/item?id=50780836"
+      },
+      {
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "score": 39,
+        "comments": 8,
+        "discuss_url": "https://news.ycombinator.com/item?id=50781297"
+      },
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "score": 1050,
+        "comments": 717,
+        "discuss_url": "https://news.ycombinator.com/item?id=50775641"
+      },
+      {
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "score": 96,
+        "comments": 32,
+        "discuss_url": "https://news.ycombinator.com/item?id=50780204"
+      },
+      {
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "score": 249,
+        "comments": 82,
+        "discuss_url": "https://news.ycombinator.com/item?id=50779419"
+      },
+      {
+        "title": "Open Music Theory",
+        "url": "https://viva.pressbooks.pub/openmusictheory/",
+        "score": 113,
+        "comments": 21,
+        "discuss_url": "https://news.ycombinator.com/item?id=50780145"
+      },
+      {
+        "title": "I gave Claude a $100 drone and some instructions",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "score": 149,
+        "comments": 49,
+        "discuss_url": "https://news.ycombinator.com/item?id=50778976"
+      },
+      {
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "url": "https://www.openbridge.no",
+        "score": 267,
+        "comments": 50,
+        "discuss_url": "https://news.ycombinator.com/item?id=50778049"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-qwjr-vrvc-999g",
+        "cve_id": "CVE-2026-145672",
+        "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qwjr-vrvc-999g"
+      },
+      {
+        "ghsa_id": "GHSA-wjqr-c34h-cqxv",
+        "cve_id": "CVE-2026-145653",
+        "summary": "Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-wjqr-c34h-cqxv"
+      },
+      {
+        "ghsa_id": "GHSA-xhch-x3f5-5v8v",
+        "cve_id": "CVE-2026-145659",
+        "summary": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xhch-x3f5-5v8v"
+      },
+      {
+        "ghsa_id": "GHSA-2jvx-rxjj-ch5v",
+        "cve_id": "CVE-2026-145654",
+        "summary": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-2jvx-rxjj-ch5v"
+      },
+      {
+        "ghsa_id": "GHSA-385w-h9pq-mg7q",
+        "cve_id": "CVE-2026-145650",
+        "summary": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-385w-h9pq-mg7q"
+      },
+      {
+        "ghsa_id": "GHSA-8925-wfp9-r5hj",
+        "cve_id": "CVE-2026-145627",
+        "summary": "Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-8925-wfp9-r5hj"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-06",
+  "text": "技术雷达 · 2026-12-06\n\n开源精选：wrong-nebula/forma\n\nA 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server\n\n今日热议：MAI Transcribe 2.5: The new frontier of speech recognition\n\n安全关注：GHSA-qwjr-vrvc-999g BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-06.html",
+  "brief": {
+    "date": "2026-12-06",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-06.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 10257,
+        "forks": 810,
+        "language": "Rust"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 7137,
+        "forks": 920,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "score": 150,
+        "comments": 35,
+        "discuss_url": "https://news.ycombinator.com/item?id=50780836"
+      },
+      {
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "score": 39,
+        "comments": 8,
+        "discuss_url": "https://news.ycombinator.com/item?id=50781297"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-qwjr-vrvc-999g",
+        "cve_id": "CVE-2026-145672",
+        "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qwjr-vrvc-999g"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
