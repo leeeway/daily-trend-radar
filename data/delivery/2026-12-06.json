@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-06",
+  "delivered": {
+    "企业微信": "2026-12-06T07:13:02.069582+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-06",
+    "text": "技术雷达 · 2026-12-06\n\n关注精选命中：4 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：wrong-nebula/forma\n\nA 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server\n\nhttps://github.com/wrong-nebula/forma\n\n开源发现：nvdriver/nvdriver\n\n暂无项目描述\n\nhttps://github.com/nvdriver/nvdriver\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-06.html",
+    "brief": {
+      "date": "2026-12-06",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-06.html",
+      "repos": [
+        {
+          "name": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma",
+          "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+          "stars": 10257,
+          "forks": 810,
+          "language": "Rust"
+        },
+        {
+          "name": "nvdriver/nvdriver",
+          "url": "https://github.com/nvdriver/nvdriver",
+          "description": "暂无项目描述",
+          "stars": 7137,
+          "forks": 920,
+          "language": "Rust"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        4,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
