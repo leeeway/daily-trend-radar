@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 11713,
+        "forks": 954,
+        "language": "Rust"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 7398,
+        "forks": 944,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "stars": 6787,
+        "forks": 1231,
+        "language": "HLSL"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+        "stars": 6459,
+        "forks": 946,
+        "language": "Assembly"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "stars": 5909,
+        "forks": 899,
+        "language": "TypeScript"
+      },
+      {
+        "name": "Reukix/Reloc",
+        "url": "https://github.com/Reukix/Reloc",
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "stars": 5012,
+        "forks": 1470,
+        "language": "Swift"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 4858,
+        "forks": 449,
+        "language": "Python"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stars": 4625,
+        "forks": 291,
+        "language": "C++"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Anonymous Lean proof of resolution of singularities",
+        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+        "score": 310,
+        "comments": 151,
+        "discuss_url": "https://news.ycombinator.com/item?id=50790089"
+      },
+      {
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "score": 863,
+        "comments": 305,
+        "discuss_url": "https://news.ycombinator.com/item?id=50784883"
+      },
+      {
+        "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+        "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+        "score": 111,
+        "comments": 76,
+        "discuss_url": "https://news.ycombinator.com/item?id=50790598"
+      },
+      {
+        "title": "Hardware design rules you should never break",
+        "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+        "score": 104,
+        "comments": 33,
+        "discuss_url": "https://news.ycombinator.com/item?id=50753954"
+      },
+      {
+        "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+        "url": "https://chetaslua.github.io/pelican-ride/",
+        "score": 349,
+        "comments": 76,
+        "discuss_url": "https://news.ycombinator.com/item?id=50790743"
+      },
+      {
+        "title": "The software industry was built on a capability gap that no longer exists",
+        "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
+        "score": 14,
+        "comments": 2,
+        "discuss_url": "https://news.ycombinator.com/item?id=50750056"
+      },
+      {
+        "title": "FreeCAD 26.3 released, moving to three releases a year",
+        "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+        "score": 69,
+        "comments": 29,
+        "discuss_url": "https://news.ycombinator.com/item?id=50790663"
+      },
+      {
+        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+        "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+        "score": 73,
+        "comments": 56,
+        "discuss_url": "https://news.ycombinator.com/item?id=50790538"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-35fg-f3hj-vw5c",
+        "cve_id": "CVE-2026-145858",
+        "summary": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-35fg-f3hj-vw5c"
+      },
+      {
+        "ghsa_id": "GHSA-f52r-c7xr-7c66",
+        "cve_id": "CVE-2026-145770",
+        "summary": "A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-f52r-c7xr-7c66"
+      },
+      {
+        "ghsa_id": "GHSA-pv4p-pvc8-hxq5",
+        "cve_id": "CVE-2026-145771",
+        "summary": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-pv4p-pvc8-hxq5"
+      },
+      {
+        "ghsa_id": "GHSA-rmxf-99xf-pqcp",
+        "cve_id": "CVE-2026-103639",
+        "summary": "Improper input validation vulnerability in Genians Genian ZTNA V6.0 allows Authentication Bypass...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-rmxf-99xf-pqcp"
+      },
+      {
+        "ghsa_id": "GHSA-m8pw-6g4h-gh8r",
+        "cve_id": "CVE-2026-145769",
+        "summary": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-m8pw-6g4h-gh8r"
+      },
+      {
+        "ghsa_id": "GHSA-w4c5-q9x2-8c95",
+        "cve_id": "CVE-2026-145768",
+        "summary": "A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-w4c5-q9x2-8c95"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-07",
+  "text": "技术雷达 · 2026-12-07\n\n开源精选：wrong-nebula/forma\n\nA 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server\n\n今日热议：Anonymous Lean proof of resolution of singularities\n\n安全关注：GHSA-35fg-f3hj-vw5c A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-07.html",
+  "brief": {
+    "date": "2026-12-07",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-07.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 11713,
+        "forks": 954,
+        "language": "Rust"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 7398,
+        "forks": 944,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Anonymous Lean proof of resolution of singularities",
+        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+        "score": 310,
+        "comments": 151,
+        "discuss_url": "https://news.ycombinator.com/item?id=50790089"
+      },
+      {
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "score": 863,
+        "comments": 305,
+        "discuss_url": "https://news.ycombinator.com/item?id=50784883"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-35fg-f3hj-vw5c",
+        "cve_id": "CVE-2026-145858",
+        "summary": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-35fg-f3hj-vw5c"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
