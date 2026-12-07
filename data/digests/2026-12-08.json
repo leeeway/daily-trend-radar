@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 12544,
+        "forks": 1006,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "stars": 8867,
+        "forks": 1541,
+        "language": "HLSL"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 7542,
+        "forks": 959,
+        "language": "Rust"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+        "stars": 6553,
+        "forks": 968,
+        "language": "Assembly"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "stars": 6027,
+        "forks": 920,
+        "language": "TypeScript"
+      },
+      {
+        "name": "Reukix/Reloc",
+        "url": "https://github.com/Reukix/Reloc",
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "stars": 5048,
+        "forks": 1486,
+        "language": "Swift"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stars": 4976,
+        "forks": 322,
+        "language": "C++"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 4936,
+        "forks": 451,
+        "language": "Python"
+      }
+    ],
+    "stories": [
+      {
+        "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+        "url": "https://www.int08h.com/post/p-256-obituary/",
+        "score": 119,
+        "comments": 25,
+        "discuss_url": "https://news.ycombinator.com/item?id=50794739"
+      },
+      {
+        "title": "They are vibecoding in the field",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "score": 184,
+        "comments": 121,
+        "discuss_url": "https://news.ycombinator.com/item?id=50797510"
+      },
+      {
+        "title": "GitHub needs collective moderation primitives",
+        "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+        "score": 132,
+        "comments": 56,
+        "discuss_url": "https://news.ycombinator.com/item?id=50797440"
+      },
+      {
+        "title": "Small acts of kindness matter more than you think (2023)",
+        "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+        "score": 119,
+        "comments": 62,
+        "discuss_url": "https://news.ycombinator.com/item?id=50797321"
+      },
+      {
+        "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+        "url": "https://arxiv.org/abs/2612.07426",
+        "score": 123,
+        "comments": 58,
+        "discuss_url": "https://news.ycombinator.com/item?id=50797112"
+      },
+      {
+        "title": "Critical Vulnerability Chain in TeamViewer Clients",
+        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "score": 475,
+        "comments": 125,
+        "discuss_url": "https://news.ycombinator.com/item?id=50793983"
+      },
+      {
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere",
+        "url": "https://cohere.com/blog/transcribe-2",
+        "score": 17,
+        "comments": 1,
+        "discuss_url": "https://news.ycombinator.com/item?id=50799662"
+      },
+      {
+        "title": "Disruption with GitHub Actions",
+        "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+        "score": 21,
+        "comments": 5,
+        "discuss_url": "https://news.ycombinator.com/item?id=50799396"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-wfcp-hvqr-748h",
+        "cve_id": "CVE-2026-146751",
+        "summary": "GuppY before 6.00.23 contains an authentication bypass vulnerability in isAdmin() in inc...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-wfcp-hvqr-748h"
+      },
+      {
+        "ghsa_id": "GHSA-qvrw-rf3m-cv39",
+        "cve_id": "CVE-2026-124048",
+        "summary": "In Progress WhatsUp Gold versions prior to 26.1.0, an insecure deserialization vulnerability...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qvrw-rf3m-cv39"
+      },
+      {
+        "ghsa_id": "GHSA-mpxh-72ff-ppp8",
+        "cve_id": "CVE-2026-146610",
+        "summary": "DooTask 0.25.39 through 1.11.0 contains a session token forgery vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-mpxh-72ff-ppp8"
+      },
+      {
+        "ghsa_id": "GHSA-c8m2-hv5p-rc86",
+        "cve_id": "CVE-2026-146607",
+        "summary": "iFlytek SkillHub 0.2.4 through 0.2.30 lacks brute-force protection on 6-digit password reset...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-c8m2-hv5p-rc86"
+      },
+      {
+        "ghsa_id": "GHSA-c2vh-34mm-9rfp",
+        "cve_id": "CVE-2026-145892",
+        "summary": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-c2vh-34mm-9rfp"
+      },
+      {
+        "ghsa_id": "GHSA-6mr5-82c5-xg9w",
+        "cve_id": "CVE-2026-145894",
+        "summary": "A flaw has been found in D-Link DCS-6501LH 3.03.02. This issue affects the function GetContentlen...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6mr5-82c5-xg9w"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-08",
+  "text": "技术雷达 · 2026-12-08\n\n开源精选：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server\n\n今日热议：P-256, Workhorse Elliptic Curve, Dies at 29\n\n安全关注：GHSA-wfcp-hvqr-748h GuppY before 6.00.23 contains an authentication bypass vulnerability in isAdmin() in inc...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-08.html",
+  "brief": {
+    "date": "2026-12-08",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-08.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 12544,
+        "forks": 1006,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "stars": 8867,
+        "forks": 1541,
+        "language": "HLSL"
+      }
+    ],
+    "stories": [
+      {
+        "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+        "url": "https://www.int08h.com/post/p-256-obituary/",
+        "score": 119,
+        "comments": 25,
+        "discuss_url": "https://news.ycombinator.com/item?id=50794739"
+      },
+      {
+        "title": "They are vibecoding in the field",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "score": 184,
+        "comments": 121,
+        "discuss_url": "https://news.ycombinator.com/item?id=50797510"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-wfcp-hvqr-748h",
+        "cve_id": "CVE-2026-146751",
+        "summary": "GuppY before 6.00.23 contains an authentication bypass vulnerability in isAdmin() in inc...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-wfcp-hvqr-748h"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
