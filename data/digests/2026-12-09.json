@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 13727,
+        "forks": 1121,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "stars": 11554,
+        "forks": 1935,
+        "language": "HLSL"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "暂无项目描述",
+        "stars": 7707,
+        "forks": 977,
+        "language": "Rust"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stars": 5666,
+        "forks": 362,
+        "language": "C++"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 5022,
+        "forks": 458,
+        "language": "Python"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 3473,
+        "forks": 356,
+        "language": "JavaScript"
+      },
+      {
+        "name": "openai/mcpfs",
+        "url": "https://github.com/openai/mcpfs",
+        "description": "MCP Filesystem Tools",
+        "stars": 3189,
+        "forks": 177,
+        "language": "Rust"
+      },
+      {
+        "name": "Nwflower/Reims-Go",
+        "url": "https://github.com/Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "stars": 3173,
+        "forks": 270,
+        "language": "Go"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "score": 380,
+        "comments": 198,
+        "discuss_url": "https://news.ycombinator.com/item?id=50810966"
+      },
+      {
+        "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+        "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+        "score": 268,
+        "comments": 94,
+        "discuss_url": "https://news.ycombinator.com/item?id=50812001"
+      },
+      {
+        "title": "Security Update Regarding HashiCorp CI Systems",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "score": 684,
+        "comments": 268,
+        "discuss_url": "https://news.ycombinator.com/item?id=50807594"
+      },
+      {
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "score": 369,
+        "comments": 267,
+        "discuss_url": "https://news.ycombinator.com/item?id=50809071"
+      },
+      {
+        "title": "State of AI 2026 by OpenRouter",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "score": 83,
+        "comments": 31,
+        "discuss_url": "https://news.ycombinator.com/item?id=50810899"
+      },
+      {
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "score": 43,
+        "comments": 11,
+        "discuss_url": "https://news.ycombinator.com/item?id=50811663"
+      },
+      {
+        "title": "Updates to R2 Pricing in 2027",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+        "score": 144,
+        "comments": 68,
+        "discuss_url": "https://news.ycombinator.com/item?id=50809372"
+      },
+      {
+        "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+        "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+        "score": 263,
+        "comments": 179,
+        "discuss_url": "https://news.ycombinator.com/item?id=50807349"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-5mpr-9fxm-6rm5",
+        "cve_id": "CVE-2026-96240",
+        "summary": "Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5mpr-9fxm-6rm5"
+      },
+      {
+        "ghsa_id": "GHSA-49v7-763c-x6wh",
+        "cve_id": "CVE-2026-45493",
+        "summary": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-49v7-763c-x6wh"
+      },
+      {
+        "ghsa_id": "GHSA-x63f-vxjf-v9fp",
+        "cve_id": "CVE-2026-44816",
+        "summary": "Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-x63f-vxjf-v9fp"
+      },
+      {
+        "ghsa_id": "GHSA-phf3-hfc9-3jh6",
+        "cve_id": "CVE-2026-147579",
+        "summary": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-phf3-hfc9-3jh6"
+      },
+      {
+        "ghsa_id": "GHSA-9q26-835w-wx36",
+        "cve_id": "CVE-2026-145700",
+        "summary": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-9q26-835w-wx36"
+      },
+      {
+        "ghsa_id": "GHSA-r6gg-m35h-c9qr",
+        "cve_id": "CVE-2026-144371",
+        "summary": "Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-r6gg-m35h-c9qr"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-09",
+  "text": "技术雷达 · 2026-12-09\n\n开源精选：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI\n\n今日热议：Nano Banana 3\n\n安全关注：GHSA-5mpr-9fxm-6rm5 Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-09.html",
+  "brief": {
+    "date": "2026-12-09",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-09.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 13727,
+        "forks": 1121,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "stars": 11554,
+        "forks": 1935,
+        "language": "HLSL"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "score": 380,
+        "comments": 198,
+        "discuss_url": "https://news.ycombinator.com/item?id=50810966"
+      },
+      {
+        "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+        "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+        "score": 268,
+        "comments": 94,
+        "discuss_url": "https://news.ycombinator.com/item?id=50812001"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-5mpr-9fxm-6rm5",
+        "cve_id": "CVE-2026-96240",
+        "summary": "Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5mpr-9fxm-6rm5"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
