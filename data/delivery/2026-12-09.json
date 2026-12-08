@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "delivered": {
+    "企业微信": "2026-12-08T19:01:41.255190+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-09",
+    "text": "技术雷达 · 2026-12-09\n\n关注精选命中：4 个开源项目 / 0 条热议 / 1 条安全公告\n\n开源发现：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server\n\nhttps://github.com/wrong-nebula/sculta\n\n开源发现：nvdriver/nvdriver\n\n暂无项目描述\n\nhttps://github.com/nvdriver/nvdriver\n\n安全提醒：GHSA-49v7-763c-x6wh\n\nDeserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized...\n\nhttps://github.com/advisories/GHSA-49v7-763c-x6wh\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-09.html",
+    "brief": {
+      "date": "2026-12-09",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-09.html",
+      "repos": [
+        {
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "stars": 13727,
+          "forks": 1121,
+          "language": "Rust"
+        },
+        {
+          "name": "nvdriver/nvdriver",
+          "url": "https://github.com/nvdriver/nvdriver",
+          "description": "暂无项目描述",
+          "stars": 7707,
+          "forks": 977,
+          "language": "Rust"
+        }
+      ],
+      "stories": [],
+      "advisories": [
+        {
+          "ghsa_id": "GHSA-49v7-763c-x6wh",
+          "cve_id": "CVE-2026-45493",
+          "summary": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized...",
+          "severity": "CRITICAL",
+          "url": "https://github.com/advisories/GHSA-49v7-763c-x6wh"
+        }
+      ],
+      "counts": [
+        4,
+        0,
+        1
+      ],
+      "personalized": true
+    }
+  }
+}
