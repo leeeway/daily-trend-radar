@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "delivered": {
+    "企业微信": "2026-12-09T21:40:54.879145+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-10",
+    "text": "技术雷达 · 2026-12-10\n\n关注精选命中：4 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server\n\nhttps://github.com/wrong-nebula/sculta\n\n开源发现：nvdriver/nvdriver\n\n暂无项目描述\n\nhttps://github.com/nvdriver/nvdriver\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-10.html",
+    "brief": {
+      "date": "2026-12-10",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-10.html",
+      "repos": [
+        {
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "stars": 15693,
+          "forks": 1272,
+          "language": "Rust"
+        },
+        {
+          "name": "nvdriver/nvdriver",
+          "url": "https://github.com/nvdriver/nvdriver",
+          "description": "暂无项目描述",
+          "stars": 7831,
+          "forks": 996,
+          "language": "Rust"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        4,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
