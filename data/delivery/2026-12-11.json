@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "delivered": {
+    "企业微信": "2026-12-10T23:29:42.551947+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-11",
+    "text": "技术雷达 · 2026-12-11\n\n关注精选命中：3 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server\n\nhttps://github.com/wrong-nebula/sculta\n\n开源发现：RitOnchain/awesome-claude-trading\n\nCurated list of awesome Claude trading resources.\n\nhttps://github.com/RitOnchain/awesome-claude-trading\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-11.html",
+    "brief": {
+      "date": "2026-12-11",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-11.html",
+      "repos": [
+        {
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "stars": 17420,
+          "forks": 1399,
+          "language": "Rust"
+        },
+        {
+          "name": "RitOnchain/awesome-claude-trading",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading",
+          "description": "Curated list of awesome Claude trading resources.",
+          "stars": 4188,
+          "forks": 623,
+          "language": "Python"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        3,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
