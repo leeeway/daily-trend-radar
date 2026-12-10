@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 17420,
+        "forks": 1399,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larpcity/larp",
+        "stars": 15580,
+        "forks": 2483,
+        "language": "HLSL"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+        "stars": 6934,
+        "forks": 452,
+        "language": "C++"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 5769,
+        "forks": 531,
+        "language": "JavaScript"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 4727,
+        "forks": 574,
+        "language": "C++"
+      },
+      {
+        "name": "RitOnchain/awesome-claude-trading",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4188,
+        "forks": 623,
+        "language": "Python"
+      },
+      {
+        "name": "openai/mcpfs",
+        "url": "https://github.com/openai/mcpfs",
+        "description": "MCP Filesystem Tools",
+        "stars": 3688,
+        "forks": 206,
+        "language": "Rust"
+      },
+      {
+        "name": "Nwflower/Reims-Go",
+        "url": "https://github.com/Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "stars": 3629,
+        "forks": 299,
+        "language": "Go"
+      }
+    ],
+    "stories": [
+      {
+        "title": "GitLab pushes a prompt injection to every instance",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "score": 300,
+        "comments": 163,
+        "discuss_url": "https://news.ycombinator.com/item?id=50843712"
+      },
+      {
+        "title": "Gemini Transcribe 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "score": 367,
+        "comments": 209,
+        "discuss_url": "https://news.ycombinator.com/item?id=50841026"
+      },
+      {
+        "title": "Attention really is all you need",
+        "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+        "score": 217,
+        "comments": 93,
+        "discuss_url": "https://news.ycombinator.com/item?id=50843521"
+      },
+      {
+        "title": "Bring back netbooks please",
+        "url": "https://jetgirl.art/bring-back-netbooks-please/",
+        "score": 78,
+        "comments": 92,
+        "discuss_url": "https://news.ycombinator.com/item?id=50844197"
+      },
+      {
+        "title": "Visualizing code helps a lot",
+        "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+        "score": 96,
+        "comments": 45,
+        "discuss_url": "https://news.ycombinator.com/item?id=50843876"
+      },
+      {
+        "title": "Evangelion UI",
+        "url": "https://www.ff.bio/ui/evangelion",
+        "score": 132,
+        "comments": 31,
+        "discuss_url": "https://news.ycombinator.com/item?id=50842081"
+      },
+      {
+        "title": "Qwen-SVG",
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "score": 607,
+        "comments": 83,
+        "discuss_url": "https://news.ycombinator.com/item?id=50837516"
+      },
+      {
+        "title": "MyTcl Is a Tcl/Tk IDE",
+        "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+        "score": 72,
+        "comments": 18,
+        "discuss_url": "https://news.ycombinator.com/item?id=50843623"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-274j-pqgc-ccq2",
+        "cve_id": "CVE-2026-28334",
+        "summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-274j-pqgc-ccq2"
+      },
+      {
+        "ghsa_id": "GHSA-56f4-9733-mrc8",
+        "cve_id": "CVE-2026-28333",
+        "summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-56f4-9733-mrc8"
+      },
+      {
+        "ghsa_id": "GHSA-6cxq-g82h-qjrr",
+        "cve_id": "CVE-2026-149771",
+        "summary": "An authentication bypass vulnerability exists in the bundled Hawtio management console of OpenNMS...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6cxq-g82h-qjrr"
+      },
+      {
+        "ghsa_id": "GHSA-xf9f-mv9x-68gf",
+        "cve_id": "CVE-2026-145783",
+        "summary": "In server mode, when kerberos is listed in AUTHENTICATION_SOURCES, pgAdmin 4 logs a user in with...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xf9f-mv9x-68gf"
+      },
+      {
+        "ghsa_id": "GHSA-3qpq-m954-rhfq",
+        "cve_id": "CVE-2026-100284",
+        "summary": "Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi)...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-3qpq-m954-rhfq"
+      },
+      {
+        "ghsa_id": "GHSA-mc88-35h7-55mx",
+        "cve_id": "CVE-2026-127238",
+        "summary": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-mc88-35h7-55mx"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-11",
+  "text": "技术雷达 · 2026-12-11\n\n开源精选：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI\n\n今日热议：GitLab pushes a prompt injection to every instance\n\n安全关注：GHSA-274j-pqgc-ccq2 SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-11.html",
+  "brief": {
+    "date": "2026-12-11",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-11.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 17420,
+        "forks": 1399,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larpcity/larp",
+        "stars": 15580,
+        "forks": 2483,
+        "language": "HLSL"
+      }
+    ],
+    "stories": [
+      {
+        "title": "GitLab pushes a prompt injection to every instance",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "score": 300,
+        "comments": 163,
+        "discuss_url": "https://news.ycombinator.com/item?id=50843712"
+      },
+      {
+        "title": "Gemini Transcribe 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "score": 367,
+        "comments": 209,
+        "discuss_url": "https://news.ycombinator.com/item?id=50841026"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-274j-pqgc-ccq2",
+        "cve_id": "CVE-2026-28334",
+        "summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-274j-pqgc-ccq2"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
