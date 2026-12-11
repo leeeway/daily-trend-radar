@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 18459,
+        "forks": 1464,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+        "stars": 16081,
+        "forks": 2559,
+        "language": "HLSL"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 8022,
+        "forks": 857,
+        "language": "C++"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+        "stars": 7099,
+        "forks": 464,
+        "language": "C++"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 6211,
+        "forks": 577,
+        "language": "JavaScript"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 4935,
+        "forks": 485,
+        "language": "Python"
+      },
+      {
+        "name": "RitOnchain/awesome-claude-trading",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4353,
+        "forks": 645,
+        "language": "Python"
+      },
+      {
+        "name": "openai/mcpfs",
+        "url": "https://github.com/openai/mcpfs",
+        "description": "MCP Filesystem Tools",
+        "stars": 3812,
+        "forks": 209,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "score": 970,
+        "comments": 546,
+        "discuss_url": "https://news.ycombinator.com/item?id=50857431"
+      },
+      {
+        "title": "Portable Markdown – A PDF Alternative",
+        "url": "https://portablemarkdown.com",
+        "score": 109,
+        "comments": 52,
+        "discuss_url": "https://news.ycombinator.com/item?id=50859578"
+      },
+      {
+        "title": "Cosmopolitan v5.0",
+        "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+        "score": 32,
+        "comments": 3,
+        "discuss_url": "https://news.ycombinator.com/item?id=50860580"
+      },
+      {
+        "title": "Show HN: I built a retro game console for my kids",
+        "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+        "score": 43,
+        "comments": 9,
+        "discuss_url": "https://news.ycombinator.com/item?id=50838363"
+      },
+      {
+        "title": "Jank is being renamed to ClojureNative",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "score": 246,
+        "comments": 50,
+        "discuss_url": "https://news.ycombinator.com/item?id=50857365"
+      },
+      {
+        "title": "PostHog got attacked and what we're doing about it",
+        "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+        "score": 34,
+        "comments": 13,
+        "discuss_url": "https://news.ycombinator.com/item?id=50860362"
+      },
+      {
+        "title": "OpenFace – A permanent archive for open-source AI models",
+        "url": "https://openface.co/",
+        "score": 845,
+        "comments": 170,
+        "discuss_url": "https://news.ycombinator.com/item?id=50850418"
+      },
+      {
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "score": 151,
+        "comments": 53,
+        "discuss_url": "https://news.ycombinator.com/item?id=50859326"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-xgmw-vgg5-rr4v",
+        "cve_id": "N/A",
+        "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"
+      },
+      {
+        "ghsa_id": "GHSA-4jrm-58g5-fxfv",
+        "cve_id": "CVE-2026-135352",
+        "summary": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv"
+      },
+      {
+        "ghsa_id": "GHSA-xv5j-cwgj-22r4",
+        "cve_id": "CVE-2026-95858",
+        "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
+      },
+      {
+        "ghsa_id": "GHSA-w76r-grxx-q5xx",
+        "cve_id": "CVE-2026-150443",
+        "summary": "tedious from 1.3.0 before 20.4.2 contains an SQL injection vulnerability that allows attackers to...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-w76r-grxx-q5xx"
+      },
+      {
+        "ghsa_id": "GHSA-rj7v-7prw-7x7r",
+        "cve_id": "CVE-2026-150350",
+        "summary": "Incus before 7.7.0 contains an authorization bypass vulnerability that allows restricted clients...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-rj7v-7prw-7x7r"
+      },
+      {
+        "ghsa_id": "GHSA-7gmh-3ph2-qc57",
+        "cve_id": "CVE-2026-150346",
+        "summary": "Incus before 7.7.0 fails to enforce the block.create_options restriction on instance root volumes...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-7gmh-3ph2-qc57"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-12",
+  "text": "技术雷达 · 2026-12-12\n\n开源精选：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI\n\n今日热议：GPT-6.3 Astra\n\n安全关注：GHSA-xgmw-vgg5-rr4v Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-12.html",
+  "brief": {
+    "date": "2026-12-12",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-12.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 18459,
+        "forks": 1464,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+        "stars": 16081,
+        "forks": 2559,
+        "language": "HLSL"
+      }
+    ],
+    "stories": [
+      {
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "score": 970,
+        "comments": 546,
+        "discuss_url": "https://news.ycombinator.com/item?id=50857431"
+      },
+      {
+        "title": "Portable Markdown – A PDF Alternative",
+        "url": "https://portablemarkdown.com",
+        "score": 109,
+        "comments": 52,
+        "discuss_url": "https://news.ycombinator.com/item?id=50859578"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-xgmw-vgg5-rr4v",
+        "cve_id": "N/A",
+        "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
