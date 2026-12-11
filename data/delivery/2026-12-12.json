@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-12",
+  "delivered": {
+    "企业微信": "2026-12-11T23:54:50.307948+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-12",
+    "text": "技术雷达 · 2026-12-12\n\n关注精选命中：4 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server\n\nhttps://github.com/wrong-nebula/sculta\n\n开源发现：51bodila/all-uncensored-ai\n\nYour own uncensored AI on your computer or phone.\n\nhttps://github.com/51bodila/all-uncensored-ai\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-12.html",
+    "brief": {
+      "date": "2026-12-12",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-12.html",
+      "repos": [
+        {
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "stars": 18459,
+          "forks": 1464,
+          "language": "Rust"
+        },
+        {
+          "name": "51bodila/all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "stars": 4935,
+          "forks": 485,
+          "language": "Python"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        4,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
