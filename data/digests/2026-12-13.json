@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 19463,
+        "forks": 1531,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+        "stars": 16470,
+        "forks": 2614,
+        "language": "HLSL"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 9990,
+        "forks": 1069,
+        "language": "C++"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+        "stars": 7208,
+        "forks": 466,
+        "language": "C++"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 6468,
+        "forks": 608,
+        "language": "JavaScript"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 5749,
+        "forks": 587,
+        "language": "Python"
+      },
+      {
+        "name": "skuza-oss/vodka",
+        "url": "https://github.com/skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "stars": 5685,
+        "forks": 578,
+        "language": "HLSL"
+      },
+      {
+        "name": "RitOnchain/awesome-claude-trading",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4431,
+        "forks": 657,
+        "language": "Python"
+      }
+    ],
+    "stories": [
+      {
+        "title": "I found re-used images in Alzheimer's papers",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "score": 91,
+        "comments": 33,
+        "discuss_url": "https://news.ycombinator.com/item?id=50870018"
+      },
+      {
+        "title": "The abc conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "score": 417,
+        "comments": 414,
+        "discuss_url": "https://news.ycombinator.com/item?id=50867875"
+      },
+      {
+        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "score": 64,
+        "comments": 20,
+        "discuss_url": "https://news.ycombinator.com/item?id=50869920"
+      },
+      {
+        "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+        "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+        "score": 36,
+        "comments": 0,
+        "discuss_url": "https://news.ycombinator.com/item?id=50869674"
+      },
+      {
+        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "url": "https://github.com/McFredward/TableTop-Beamer",
+        "score": 218,
+        "comments": 47,
+        "discuss_url": "https://news.ycombinator.com/item?id=50867196"
+      },
+      {
+        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "score": 230,
+        "comments": 53,
+        "discuss_url": "https://news.ycombinator.com/item?id=50867581"
+      },
+      {
+        "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+        "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+        "score": 96,
+        "comments": 24,
+        "discuss_url": "https://news.ycombinator.com/item?id=50861722"
+      },
+      {
+        "title": "A Brain Tumor Patient's Journey",
+        "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+        "score": 43,
+        "comments": 4,
+        "discuss_url": "https://news.ycombinator.com/item?id=50842627"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-56m6-4r4m-qf47",
+        "cve_id": "CVE-2026-150703",
+        "summary": "The Postiz support bot serves the Postiz community server on Discord. Its administrator commands,...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-56m6-4r4m-qf47"
+      },
+      {
+        "ghsa_id": "GHSA-72p9-5m6r-68r8",
+        "cve_id": "CVE-2026-150428",
+        "summary": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-72p9-5m6r-68r8"
+      },
+      {
+        "ghsa_id": "GHSA-c8x3-4jf8-r3x9",
+        "cve_id": "CVE-2026-130877",
+        "summary": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-c8x3-4jf8-r3x9"
+      },
+      {
+        "ghsa_id": "GHSA-v5pg-8m29-xqp4",
+        "cve_id": "CVE-2026-150684",
+        "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-v5pg-8m29-xqp4"
+      },
+      {
+        "ghsa_id": "GHSA-6vgr-8jh7-r278",
+        "cve_id": "CVE-2026-150682",
+        "summary": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6vgr-8jh7-r278"
+      },
+      {
+        "ghsa_id": "GHSA-8qvq-2qcc-435r",
+        "cve_id": "CVE-2026-150683",
+        "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-8qvq-2qcc-435r"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-13",
+  "text": "技术雷达 · 2026-12-13\n\n开源精选：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI\n\n今日热议：I found re-used images in Alzheimer's papers\n\n安全关注：GHSA-56m6-4r4m-qf47 The Postiz support bot serves the Postiz community server on Discord. Its administrator commands,...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-13.html",
+  "brief": {
+    "date": "2026-12-13",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-13.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 19463,
+        "forks": 1531,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+        "stars": 16470,
+        "forks": 2614,
+        "language": "HLSL"
+      }
+    ],
+    "stories": [
+      {
+        "title": "I found re-used images in Alzheimer's papers",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "score": 91,
+        "comments": 33,
+        "discuss_url": "https://news.ycombinator.com/item?id=50870018"
+      },
+      {
+        "title": "The abc conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "score": 417,
+        "comments": 414,
+        "discuss_url": "https://news.ycombinator.com/item?id=50867875"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-56m6-4r4m-qf47",
+        "cve_id": "CVE-2026-150703",
+        "summary": "The Postiz support bot serves the Postiz community server on Discord. Its administrator commands,...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-56m6-4r4m-qf47"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
