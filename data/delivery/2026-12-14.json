@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-14",
+  "delivered": {
+    "企业微信": "2026-12-13T22:13:28.562603+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-14",
+    "text": "技术雷达 · 2026-12-14\n\n关注精选命中：3 个开源项目 / 1 条热议 / 0 条安全公告\n\n开源发现：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server\n\nhttps://github.com/wrong-nebula/sculta\n\n开源发现：51bodila/all-uncensored-ai\n\nYour own uncensored AI on your computer or phone.\n\nhttps://github.com/51bodila/all-uncensored-ai\n\n开发者热议：AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n\nhttps://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-14.html",
+    "brief": {
+      "date": "2026-12-14",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-14.html",
+      "repos": [
+        {
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "stars": 23282,
+          "forks": 1813,
+          "language": "Rust"
+        },
+        {
+          "name": "51bodila/all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "stars": 6181,
+          "forks": 629,
+          "language": "Python"
+        }
+      ],
+      "stories": [
+        {
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "score": 235,
+          "comments": 57,
+          "discuss_url": "https://news.ycombinator.com/item?id=50869724"
+        }
+      ],
+      "advisories": [],
+      "counts": [
+        3,
+        1,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
