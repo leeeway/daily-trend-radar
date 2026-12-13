@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 23282,
+        "forks": 1813,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "LarpCity main repository.",
+        "stars": 16720,
+        "forks": 2647,
+        "language": "HLSL"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 11439,
+        "forks": 1240,
+        "language": "C++"
+      },
+      {
+        "name": "skuza-oss/vodka",
+        "url": "https://github.com/skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "stars": 7978,
+        "forks": 811,
+        "language": "HLSL"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+        "stars": 7314,
+        "forks": 470,
+        "language": "C++"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 7002,
+        "forks": 664,
+        "language": "JavaScript"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 6181,
+        "forks": 629,
+        "language": "Python"
+      },
+      {
+        "name": "RitOnchain/awesome-claude-trading",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4509,
+        "forks": 668,
+        "language": "Python"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "url": "https://gravitylinux.org/blog/m4-release/",
+        "score": 195,
+        "comments": 70,
+        "discuss_url": "https://news.ycombinator.com/item?id=50880229"
+      },
+      {
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "score": 234,
+        "comments": 193,
+        "discuss_url": "https://news.ycombinator.com/item?id=50879862"
+      },
+      {
+        "title": "Ask HN: What are you working on? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50880426",
+        "score": 84,
+        "comments": 268,
+        "discuss_url": "https://news.ycombinator.com/item?id=50880426"
+      },
+      {
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "score": 235,
+        "comments": 57,
+        "discuss_url": "https://news.ycombinator.com/item?id=50869724"
+      },
+      {
+        "title": "Native macOS on OnePlus Pad 2 Pro",
+        "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+        "score": 39,
+        "comments": 10,
+        "discuss_url": "https://news.ycombinator.com/item?id=50881180"
+      },
+      {
+        "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+        "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+        "score": 150,
+        "comments": 79,
+        "discuss_url": "https://news.ycombinator.com/item?id=50839932"
+      },
+      {
+        "title": "Consider the Lobster (2004) [pdf]",
+        "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+        "score": 77,
+        "comments": 20,
+        "discuss_url": "https://news.ycombinator.com/item?id=50879699"
+      },
+      {
+        "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+        "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+        "score": 1,
+        "comments": 0,
+        "discuss_url": "https://news.ycombinator.com/item?id=50881178"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-v722-xg96-65wx",
+        "cve_id": "CVE-2026-151073",
+        "summary": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-v722-xg96-65wx"
+      },
+      {
+        "ghsa_id": "GHSA-rmp9-pf99-cm6q",
+        "cve_id": "CVE-2026-151064",
+        "summary": "Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-rmp9-pf99-cm6q"
+      },
+      {
+        "ghsa_id": "GHSA-whw3-c6qr-73qj",
+        "cve_id": "CVE-2026-150458",
+        "summary": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-whw3-c6qr-73qj"
+      },
+      {
+        "ghsa_id": "GHSA-xq64-7mqf-6ffh",
+        "cve_id": "CVE-2026-150454",
+        "summary": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xq64-7mqf-6ffh"
+      },
+      {
+        "ghsa_id": "GHSA-56m6-4r4m-qf47",
+        "cve_id": "CVE-2026-150703",
+        "summary": "The Postiz support bot serves the Postiz community server on Discord. Its administrator commands,...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-56m6-4r4m-qf47"
+      },
+      {
+        "ghsa_id": "GHSA-72p9-5m6r-68r8",
+        "cve_id": "CVE-2026-150428",
+        "summary": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-72p9-5m6r-68r8"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-14",
+  "text": "技术雷达 · 2026-12-14\n\n开源精选：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI\n\n今日热议：Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n\n安全关注：GHSA-v722-xg96-65wx D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-14.html",
+  "brief": {
+    "date": "2026-12-14",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-14.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 23282,
+        "forks": 1813,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "LarpCity main repository.",
+        "stars": 16720,
+        "forks": 2647,
+        "language": "HLSL"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "url": "https://gravitylinux.org/blog/m4-release/",
+        "score": 195,
+        "comments": 70,
+        "discuss_url": "https://news.ycombinator.com/item?id=50880229"
+      },
+      {
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "score": 234,
+        "comments": 193,
+        "discuss_url": "https://news.ycombinator.com/item?id=50879862"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-v722-xg96-65wx",
+        "cve_id": "CVE-2026-151073",
+        "summary": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-v722-xg96-65wx"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
