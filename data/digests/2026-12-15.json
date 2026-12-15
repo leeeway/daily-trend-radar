@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 26372,
+        "forks": 2054,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "LarpCity main repository.",
+        "stars": 17004,
+        "forks": 2698,
+        "language": "HLSL"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 13091,
+        "forks": 1430,
+        "language": "C++"
+      },
+      {
+        "name": "skuza-oss/vodka",
+        "url": "https://github.com/skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "stars": 10090,
+        "forks": 1068,
+        "language": "HLSL"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+        "stars": 7465,
+        "forks": 481,
+        "language": "C++"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 7408,
+        "forks": 698,
+        "language": "JavaScript"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 6677,
+        "forks": 684,
+        "language": "Python"
+      },
+      {
+        "name": "LewisOrton/tailremote",
+        "url": "https://github.com/LewisOrton/tailremote",
+        "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+        "stars": 5304,
+        "forks": 419,
+        "language": "C"
+      }
+    ],
+    "stories": [
+      {
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "score": 135,
+        "comments": 54,
+        "discuss_url": "https://news.ycombinator.com/item?id=50899404"
+      },
+      {
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "score": 1102,
+        "comments": 1006,
+        "discuss_url": "https://news.ycombinator.com/item?id=50895017"
+      },
+      {
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "score": 1905,
+        "comments": 819,
+        "discuss_url": "https://news.ycombinator.com/item?id=50889013"
+      },
+      {
+        "title": "Technical Review at Oxide",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "score": 204,
+        "comments": 60,
+        "discuss_url": "https://news.ycombinator.com/item?id=50895419"
+      },
+      {
+        "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+        "url": "https://github.com/ds-kimi/keytremor",
+        "score": 194,
+        "comments": 66,
+        "discuss_url": "https://news.ycombinator.com/item?id=50896804"
+      },
+      {
+        "title": "Unauthorized access to the information system of France's Ministry of Finance",
+        "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+        "score": 137,
+        "comments": 31,
+        "discuss_url": "https://news.ycombinator.com/item?id=50897197"
+      },
+      {
+        "title": "Gemini Agent",
+        "url": "https://gemini.google/overview/agent/",
+        "score": 427,
+        "comments": 209,
+        "discuss_url": "https://news.ycombinator.com/item?id=50893169"
+      },
+      {
+        "title": "No home",
+        "url": "https://ethanmarcotte.com/wrote/no-home/",
+        "score": 339,
+        "comments": 125,
+        "discuss_url": "https://news.ycombinator.com/item?id=50894248"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-68qg-5vwx-p35c",
+        "cve_id": "CVE-2026-151973",
+        "summary": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 contains a missing authorization vulnerability where...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-68qg-5vwx-p35c"
+      },
+      {
+        "ghsa_id": "GHSA-5xc8-h59p-mv2g",
+        "cve_id": "CVE-2026-151925",
+        "summary": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows the planner...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5xc8-h59p-mv2g"
+      },
+      {
+        "ghsa_id": "GHSA-r5rf-gv3c-8443",
+        "cve_id": "CVE-2026-151921",
+        "summary": "BaaRai ARTEX before 0.7.1 contains a validation bypass vulnerability in matchOne that causes...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-r5rf-gv3c-8443"
+      },
+      {
+        "ghsa_id": "GHSA-5mgv-2m63-v8hc",
+        "cve_id": "CVE-2026-151915",
+        "summary": "BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in wsWrite, wsMkdir,...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5mgv-2m63-v8hc"
+      },
+      {
+        "ghsa_id": "GHSA-x8pr-m63j-63q3",
+        "cve_id": "CVE-2026-151911",
+        "summary": "BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-x8pr-m63j-63q3"
+      },
+      {
+        "ghsa_id": "GHSA-cj9w-w2mj-pg3x",
+        "cve_id": "CVE-2026-151906",
+        "summary": "BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers and request bodies...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-cj9w-w2mj-pg3x"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-15",
+  "text": "技术雷达 · 2026-12-15\n\n开源精选：wrong-nebula/sculta\n\nA 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI\n\n今日热议：GPT-6.3 Astra is a beast at video creation and 3D modeling\n\n安全关注：GHSA-68qg-5vwx-p35c Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 contains a missing authorization vulnerability where...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-15.html",
+  "brief": {
+    "date": "2026-12-15",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-15.html",
+    "repos": [
+      {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 26372,
+        "forks": 2054,
+        "language": "Rust"
+      },
+      {
+        "name": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "LarpCity main repository.",
+        "stars": 17004,
+        "forks": 2698,
+        "language": "HLSL"
+      }
+    ],
+    "stories": [
+      {
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "score": 135,
+        "comments": 54,
+        "discuss_url": "https://news.ycombinator.com/item?id=50899404"
+      },
+      {
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "score": 1102,
+        "comments": 1006,
+        "discuss_url": "https://news.ycombinator.com/item?id=50895017"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-68qg-5vwx-p35c",
+        "cve_id": "CVE-2026-151973",
+        "summary": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 contains a missing authorization vulnerability where...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-68qg-5vwx-p35c"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
