@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "delivered": {
+    "企业微信": "2026-12-16T17:33:32.759651+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-17",
+    "text": "技术雷达 · 2026-12-17\n\n关注精选命中：5 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\n\nhttps://github.com/walidboulanouar/freefall\n\n开源发现：51bodila/all-uncensored-ai\n\nYour own uncensored AI on your computer or phone.\n\nhttps://github.com/51bodila/all-uncensored-ai\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-17.html",
+    "brief": {
+      "date": "2026-12-17",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-17.html",
+      "repos": [
+        {
+          "name": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "stars": 16319,
+          "forks": 2895,
+          "language": "Python"
+        },
+        {
+          "name": "51bodila/all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "stars": 7122,
+          "forks": 735,
+          "language": "Python"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        5,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
