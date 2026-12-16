@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 16319,
+        "forks": 2895,
+        "language": "Python"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 14622,
+        "forks": 1627,
+        "language": "C++"
+      },
+      {
+        "name": "skuza-oss/vodka",
+        "url": "https://github.com/skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "stars": 12202,
+        "forks": 1360,
+        "language": "HLSL"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 8008,
+        "forks": 762,
+        "language": "JavaScript"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 7122,
+        "forks": 735,
+        "language": "Python"
+      },
+      {
+        "name": "RitOnchain/awesome-claude-trading",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4666,
+        "forks": 697,
+        "language": "Python"
+      },
+      {
+        "name": "51bodila/quant-trading-math",
+        "url": "https://github.com/51bodila/quant-trading-math",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "stars": 4039,
+        "forks": 882,
+        "language": "Python"
+      },
+      {
+        "name": "anshpay/simbox",
+        "url": "https://github.com/anshpay/simbox",
+        "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+        "stars": 3555,
+        "forks": 327,
+        "language": "Python"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "score": 259,
+        "comments": 121,
+        "discuss_url": "https://news.ycombinator.com/item?id=50921547"
+      },
+      {
+        "title": "Allstate has been attacked almost continuously by AI tools",
+        "url": "https://www.allstate.com/serviceupdate",
+        "score": 99,
+        "comments": 42,
+        "discuss_url": "https://news.ycombinator.com/item?id=50921788"
+      },
+      {
+        "title": "Micron and Apple expand partnership with American-made memory",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+        "score": 202,
+        "comments": 78,
+        "discuss_url": "https://news.ycombinator.com/item?id=50920167"
+      },
+      {
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/saadkamal/opensky",
+        "score": 152,
+        "comments": 47,
+        "discuss_url": "https://news.ycombinator.com/item?id=50920909"
+      },
+      {
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "url": "https://arxiv.org/abs/2612.23815",
+        "score": 134,
+        "comments": 44,
+        "discuss_url": "https://news.ycombinator.com/item?id=50919789"
+      },
+      {
+        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "score": 204,
+        "comments": 54,
+        "discuss_url": "https://news.ycombinator.com/item?id=50921426"
+      },
+      {
+        "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+        "url": "https://www.workatastartup.com/jobs/130698",
+        "score": 1,
+        "comments": 0,
+        "discuss_url": "https://news.ycombinator.com/item?id=50922351"
+      },
+      {
+        "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+        "url": "https://blog.ui.com/article/introducing-unifi-remote",
+        "score": 191,
+        "comments": 75,
+        "discuss_url": "https://news.ycombinator.com/item?id=50918356"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-p4f5-76q4-ffq7",
+        "cve_id": "CVE-2026-140097",
+        "summary": "Vite: Network-exposed development server permits remote code execution",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
+      },
+      {
+        "ghsa_id": "GHSA-x5mj-qprw-97mm",
+        "cve_id": "CVE-2026-73689",
+        "summary": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-x5mj-qprw-97mm"
+      },
+      {
+        "ghsa_id": "GHSA-xf2q-ppv4-2vwj",
+        "cve_id": "CVE-2026-153406",
+        "summary": "A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xf2q-ppv4-2vwj"
+      },
+      {
+        "ghsa_id": "GHSA-h656-5jjg-hj6x",
+        "cve_id": "CVE-2026-145683",
+        "summary": "In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-h656-5jjg-hj6x"
+      },
+      {
+        "ghsa_id": "GHSA-4f26-pxv4-p55p",
+        "cve_id": "CVE-2026-145678",
+        "summary": "In PgBouncer 1.6.0 through 1.26.1, when auth_query returns a NULL password for a user, the string...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-4f26-pxv4-p55p"
+      },
+      {
+        "ghsa_id": "GHSA-r44x-6j2h-47jr",
+        "cve_id": "CVE-2026-145679",
+        "summary": "In PgBouncer 1.25.0 through 1.26.1, with auth_type = hba and an HBA file containing ldap rules...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-r44x-6j2h-47jr"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-17",
+  "text": "技术雷达 · 2026-12-17\n\n开源精选：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo\n\n今日热议：Gemini Titanium\n\n安全关注：GHSA-p4f5-76q4-ffq7 Vite: Network-exposed development server permits remote code execution\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-17.html",
+  "brief": {
+    "date": "2026-12-17",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-17.html",
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 16319,
+        "forks": 2895,
+        "language": "Python"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 14622,
+        "forks": 1627,
+        "language": "C++"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "score": 259,
+        "comments": 121,
+        "discuss_url": "https://news.ycombinator.com/item?id=50921547"
+      },
+      {
+        "title": "Allstate has been attacked almost continuously by AI tools",
+        "url": "https://www.allstate.com/serviceupdate",
+        "score": 99,
+        "comments": 42,
+        "discuss_url": "https://news.ycombinator.com/item?id=50921788"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-p4f5-76q4-ffq7",
+        "cve_id": "CVE-2026-140097",
+        "summary": "Vite: Network-exposed development server permits remote code execution",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
