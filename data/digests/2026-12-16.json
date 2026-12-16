@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 14049,
+        "forks": 1554,
+        "language": "C++"
+      },
+      {
+        "name": "skuza-oss/vodka",
+        "url": "https://github.com/skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "stars": 11527,
+        "forks": 1238,
+        "language": "HLSL"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 7812,
+        "forks": 746,
+        "language": "JavaScript"
+      },
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 7751,
+        "forks": 1364,
+        "language": "Python"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 7018,
+        "forks": 724,
+        "language": "Python"
+      },
+      {
+        "name": "RitOnchain/awesome-claude-trading",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4633,
+        "forks": 689,
+        "language": "Python"
+      },
+      {
+        "name": "51bodila/quant-trading-math",
+        "url": "https://github.com/51bodila/quant-trading-math",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "stars": 3992,
+        "forks": 877,
+        "language": "Python"
+      },
+      {
+        "name": "anshpay/simbox",
+        "url": "https://github.com/anshpay/simbox",
+        "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+        "stars": 3487,
+        "forks": 318,
+        "language": "Python"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "score": 183,
+        "comments": 38,
+        "discuss_url": "https://news.ycombinator.com/item?id=50912948"
+      },
+      {
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "score": 1817,
+        "comments": 934,
+        "discuss_url": "https://news.ycombinator.com/item?id=50906571"
+      },
+      {
+        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+        "url": "https://www.health100.com/phr_privacy_policy",
+        "score": 337,
+        "comments": 99,
+        "discuss_url": "https://news.ycombinator.com/item?id=50910525"
+      },
+      {
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "score": 616,
+        "comments": 233,
+        "discuss_url": "https://news.ycombinator.com/item?id=50909348"
+      },
+      {
+        "title": "Gemini Decision 2",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "score": 212,
+        "comments": 69,
+        "discuss_url": "https://news.ycombinator.com/item?id=50911482"
+      },
+      {
+        "title": "Way faster lossless compression with LLMs",
+        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "score": 14,
+        "comments": 2,
+        "discuss_url": "https://news.ycombinator.com/item?id=50913660"
+      },
+      {
+        "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+        "score": 46,
+        "comments": 39,
+        "discuss_url": "https://news.ycombinator.com/item?id=50912733"
+      },
+      {
+        "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "score": 29,
+        "comments": 26,
+        "discuss_url": "https://news.ycombinator.com/item?id=50913292"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-m8f9-rmcw-6m7f",
+        "cve_id": "CVE-2026-152981",
+        "summary": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-m8f9-rmcw-6m7f"
+      },
+      {
+        "ghsa_id": "GHSA-chv7-r544-7vqg",
+        "cve_id": "CVE-2026-152982",
+        "summary": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in the GnuTLS...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-chv7-r544-7vqg"
+      },
+      {
+        "ghsa_id": "GHSA-3p95-mgrw-c735",
+        "cve_id": "CVE-2026-152979",
+        "summary": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-3p95-mgrw-c735"
+      },
+      {
+        "ghsa_id": "GHSA-gvmf-84xp-5c4j",
+        "cve_id": "CVE-2026-152952",
+        "summary": "mcp-atlassian before 0.24.1 contains a path injection and SSRF vulnerability that allows tool...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-gvmf-84xp-5c4j"
+      },
+      {
+        "ghsa_id": "GHSA-7fhm-3rww-366r",
+        "cve_id": "CVE-2026-127583",
+        "summary": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component:...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-7fhm-3rww-366r"
+      },
+      {
+        "ghsa_id": "GHSA-mhv6-qr9g-fwcf",
+        "cve_id": "CVE-2026-127581",
+        "summary": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-mhv6-qr9g-fwcf"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-16",
+  "text": "技术雷达 · 2026-12-16\n\n开源精选：tiann/iDroid\n\nOpen an app. You're in iOS.\n\n今日热议：Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]\n\n安全关注：GHSA-m8f9-rmcw-6m7f libEtPan through 2.0.1 contains an improper certificate validation vulnerability in...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-16.html",
+  "brief": {
+    "date": "2026-12-16",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-16.html",
+    "repos": [
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 14049,
+        "forks": 1554,
+        "language": "C++"
+      },
+      {
+        "name": "skuza-oss/vodka",
+        "url": "https://github.com/skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "stars": 11527,
+        "forks": 1238,
+        "language": "HLSL"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "score": 183,
+        "comments": 38,
+        "discuss_url": "https://news.ycombinator.com/item?id=50912948"
+      },
+      {
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "score": 1817,
+        "comments": 934,
+        "discuss_url": "https://news.ycombinator.com/item?id=50906571"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-m8f9-rmcw-6m7f",
+        "cve_id": "CVE-2026-152981",
+        "summary": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-m8f9-rmcw-6m7f"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
