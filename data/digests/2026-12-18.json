@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 24887,
+        "forks": 4443,
+        "language": "Python"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 15394,
+        "forks": 1735,
+        "language": "C++"
+      },
+      {
+        "name": "skuza-oss/vodka",
+        "url": "https://github.com/skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "stars": 13144,
+        "forks": 1520,
+        "language": "HLSL"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 8202,
+        "forks": 785,
+        "language": "JavaScript"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 7355,
+        "forks": 766,
+        "language": "Python"
+      },
+      {
+        "name": "RitOnchain/awesome-claude-trading",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4693,
+        "forks": 701,
+        "language": "Python"
+      },
+      {
+        "name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stars": 4595,
+        "forks": 650,
+        "language": "JavaScript"
+      },
+      {
+        "name": "51bodila/quant-trading-math",
+        "url": "https://github.com/51bodila/quant-trading-math",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "stars": 4067,
+        "forks": 888,
+        "language": "Python"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "score": 138,
+        "comments": 112,
+        "discuss_url": "https://news.ycombinator.com/item?id=50940325"
+      },
+      {
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "score": 869,
+        "comments": 233,
+        "discuss_url": "https://news.ycombinator.com/item?id=50936183"
+      },
+      {
+        "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "score": 576,
+        "comments": 299,
+        "discuss_url": "https://news.ycombinator.com/item?id=50936753"
+      },
+      {
+        "title": "Claude Conjectures",
+        "url": "https://www.anthropic.com/conjectures",
+        "score": 213,
+        "comments": 97,
+        "discuss_url": "https://news.ycombinator.com/item?id=50938868"
+      },
+      {
+        "title": "1Password Autofill Leaked Name, Email and Card Digits",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "score": 57,
+        "comments": 34,
+        "discuss_url": "https://news.ycombinator.com/item?id=50939439"
+      },
+      {
+        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+        "url": "https://news.ycombinator.com/item?id=50936177",
+        "score": 454,
+        "comments": 163,
+        "discuss_url": "https://news.ycombinator.com/item?id=50936177"
+      },
+      {
+        "title": "Go 1.28 Release Candidate is released",
+        "url": "https://go.dev/doc/go1.28",
+        "score": 65,
+        "comments": 36,
+        "discuss_url": "https://news.ycombinator.com/item?id=50938897"
+      },
+      {
+        "title": "Technical analysis of the November 2026 security incident",
+        "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+        "score": 117,
+        "comments": 84,
+        "discuss_url": "https://news.ycombinator.com/item?id=50939388"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-vh3q-4xrq-5522",
+        "cve_id": "CVE-2026-155172",
+        "summary": "CoAI through 4.0.0 contains a rate limit bypass vulnerability that allows unauthenticated...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-vh3q-4xrq-5522"
+      },
+      {
+        "ghsa_id": "GHSA-x28p-fjhg-8xmh",
+        "cve_id": "CVE-2026-74910",
+        "summary": "An unauthenticated remote code execution is possible in RackTables due to a combination of two...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-x28p-fjhg-8xmh"
+      },
+      {
+        "ghsa_id": "GHSA-v72w-6g6h-hpq3",
+        "cve_id": "CVE-2026-155139",
+        "summary": "Source review identified potential node compromise through Kernel Module Management's...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-v72w-6g6h-hpq3"
+      },
+      {
+        "ghsa_id": "GHSA-jgww-x55m-rfjv",
+        "cve_id": "CVE-2026-103947",
+        "summary": "Nessus versions prior to 10.12.5 do not sufficiently verify the integrity of plugin archives...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-jgww-x55m-rfjv"
+      },
+      {
+        "ghsa_id": "GHSA-3p65-rq85-hx3c",
+        "cve_id": "CVE-2026-153824",
+        "summary": "In Eclipse Vert.x versions [5.2.0,5.2.4], \n\n\n\nIn the Vert.x PostgreSQL client, the ...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-3p65-rq85-hx3c"
+      },
+      {
+        "ghsa_id": "GHSA-54pm-gfpw-9q4v",
+        "cve_id": "CVE-2026-149556",
+        "summary": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-54pm-gfpw-9q4v"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-18",
+  "text": "技术雷达 · 2026-12-18\n\n开源精选：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo\n\n今日热议：Mistral 5 Nano and Flash\n\n安全关注：GHSA-vh3q-4xrq-5522 CoAI through 4.0.0 contains a rate limit bypass vulnerability that allows unauthenticated...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-18.html",
+  "brief": {
+    "date": "2026-12-18",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-18.html",
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 24887,
+        "forks": 4443,
+        "language": "Python"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 15394,
+        "forks": 1735,
+        "language": "C++"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "score": 138,
+        "comments": 112,
+        "discuss_url": "https://news.ycombinator.com/item?id=50940325"
+      },
+      {
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "score": 869,
+        "comments": 233,
+        "discuss_url": "https://news.ycombinator.com/item?id=50936183"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-vh3q-4xrq-5522",
+        "cve_id": "CVE-2026-155172",
+        "summary": "CoAI through 4.0.0 contains a rate limit bypass vulnerability that allows unauthenticated...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-vh3q-4xrq-5522"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
