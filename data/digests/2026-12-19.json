@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 29991,
+        "forks": 5216,
+        "language": "Python"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 16148,
+        "forks": 1840,
+        "language": "C++"
+      },
+      {
+        "name": "skuza-oss/vodka",
+        "url": "https://github.com/skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "stars": 13946,
+        "forks": 1638,
+        "language": "HLSL"
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 8364,
+        "forks": 805,
+        "language": "JavaScript"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 7899,
+        "forks": 832,
+        "language": "Python"
+      },
+      {
+        "name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stars": 5572,
+        "forks": 791,
+        "language": "JavaScript"
+      },
+      {
+        "name": "RitOnchain/awesome-claude-trading",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4716,
+        "forks": 704,
+        "language": "Python"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "stars": 4612,
+        "forks": 283,
+        "language": "Python"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Anna's Archive Torrent Swarm Triage",
+        "url": "https://project-elyx.github.io/ATor/",
+        "score": 258,
+        "comments": 95,
+        "discuss_url": "https://news.ycombinator.com/item?id=50955002"
+      },
+      {
+        "title": "GPT‑Live‑1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "score": 263,
+        "comments": 105,
+        "discuss_url": "https://news.ycombinator.com/item?id=50953208"
+      },
+      {
+        "title": "M 7.1 – East of Hokkaido, Japan",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+        "score": 30,
+        "comments": 2,
+        "discuss_url": "https://news.ycombinator.com/item?id=50955630"
+      },
+      {
+        "title": "Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "score": 349,
+        "comments": 301,
+        "discuss_url": "https://news.ycombinator.com/item?id=50953587"
+      },
+      {
+        "title": "Contabo got pwned. How bad is it? They'd like to know too",
+        "url": "https://chalmovsky.com/posts/contabo",
+        "score": 241,
+        "comments": 53,
+        "discuss_url": "https://news.ycombinator.com/item?id=50951711"
+      },
+      {
+        "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+        "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+        "score": 77,
+        "comments": 24,
+        "discuss_url": "https://news.ycombinator.com/item?id=50952346"
+      },
+      {
+        "title": "Anthropic's Rattle Language",
+        "url": "https://github.com/anthropics/rattle",
+        "score": 313,
+        "comments": 236,
+        "discuss_url": "https://news.ycombinator.com/item?id=50953345"
+      },
+      {
+        "title": "The Future of Libjpeg-Turbo",
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+        "score": 130,
+        "comments": 58,
+        "discuss_url": "https://news.ycombinator.com/item?id=50951802"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-8p7v-pxh7-mwxx",
+        "cve_id": "CVE-2026-155114",
+        "summary": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-8p7v-pxh7-mwxx"
+      },
+      {
+        "ghsa_id": "GHSA-wjqc-vj25-j9cw",
+        "cve_id": "CVE-2026-146888",
+        "summary": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-wjqc-vj25-j9cw"
+      },
+      {
+        "ghsa_id": "GHSA-6wjm-582w-v6xp",
+        "cve_id": "CVE-2026-155121",
+        "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6wjm-582w-v6xp"
+      },
+      {
+        "ghsa_id": "GHSA-c73r-p59c-94mq",
+        "cve_id": "CVE-2026-155119",
+        "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-c73r-p59c-94mq"
+      },
+      {
+        "ghsa_id": "GHSA-r2v5-qrh3-r3pg",
+        "cve_id": "CVE-2026-155120",
+        "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-r2v5-qrh3-r3pg"
+      },
+      {
+        "ghsa_id": "GHSA-vgxm-ghrv-f2rp",
+        "cve_id": "CVE-2026-132058",
+        "summary": "Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-vgxm-ghrv-f2rp"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-19",
+  "text": "技术雷达 · 2026-12-19\n\n开源精选：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo\n\n今日热议：Anna's Archive Torrent Swarm Triage\n\n安全关注：GHSA-8p7v-pxh7-mwxx A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-19.html",
+  "brief": {
+    "date": "2026-12-19",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-19.html",
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 29991,
+        "forks": 5216,
+        "language": "Python"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 16148,
+        "forks": 1840,
+        "language": "C++"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Anna's Archive Torrent Swarm Triage",
+        "url": "https://project-elyx.github.io/ATor/",
+        "score": 258,
+        "comments": 95,
+        "discuss_url": "https://news.ycombinator.com/item?id=50955002"
+      },
+      {
+        "title": "GPT‑Live‑1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "score": 263,
+        "comments": 105,
+        "discuss_url": "https://news.ycombinator.com/item?id=50953208"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-8p7v-pxh7-mwxx",
+        "cve_id": "CVE-2026-155114",
+        "summary": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-8p7v-pxh7-mwxx"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
