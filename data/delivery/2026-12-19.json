@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-19",
+  "delivered": {
+    "企业微信": "2026-12-18T19:15:00.718069+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-19",
+    "text": "技术雷达 · 2026-12-19\n\n关注精选命中：4 个开源项目 / 0 条热议 / 1 条安全公告\n\n开源发现：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\n\nhttps://github.com/walidboulanouar/freefall\n\n开源发现：51bodila/all-uncensored-ai\n\nYour own uncensored AI on your computer or phone.\n\nhttps://github.com/51bodila/all-uncensored-ai\n\n安全提醒：GHSA-vgxm-ghrv-f2rp\n\nPerfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin...\n\nhttps://github.com/advisories/GHSA-vgxm-ghrv-f2rp\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-19.html",
+    "brief": {
+      "date": "2026-12-19",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-19.html",
+      "repos": [
+        {
+          "name": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "stars": 29991,
+          "forks": 5216,
+          "language": "Python"
+        },
+        {
+          "name": "51bodila/all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "stars": 7899,
+          "forks": 832,
+          "language": "Python"
+        }
+      ],
+      "stories": [],
+      "advisories": [
+        {
+          "ghsa_id": "GHSA-vgxm-ghrv-f2rp",
+          "cve_id": "CVE-2026-132058",
+          "summary": "Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin...",
+          "severity": "CRITICAL",
+          "url": "https://github.com/advisories/GHSA-vgxm-ghrv-f2rp"
+        }
+      ],
+      "counts": [
+        4,
+        0,
+        1
+      ],
+      "personalized": true
+    }
+  }
+}
