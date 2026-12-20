@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-21",
+  "delivered": {
+    "企业微信": "2026-12-20T18:48:54.382295+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-21",
+    "text": "技术雷达 · 2026-12-21\n\n关注精选命中：4 个开源项目 / 1 条热议 / 0 条安全公告\n\n开源发现：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\n\nhttps://github.com/walidboulanouar/freefall\n\n开源发现：anthropics/rattle\n\n暂无项目描述\n\nhttps://github.com/anthropics/rattle\n\n开发者热议：3FS: High Performance Distributed Filesystem\n\nhttps://github.com/deepseek-ai/3fs\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-21.html",
+    "brief": {
+      "date": "2026-12-21",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-21.html",
+      "repos": [
+        {
+          "name": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "stars": 35745,
+          "forks": 6088,
+          "language": "Python"
+        },
+        {
+          "name": "anthropics/rattle",
+          "url": "https://github.com/anthropics/rattle",
+          "description": "暂无项目描述",
+          "stars": 24914,
+          "forks": 1881,
+          "language": "Rust"
+        }
+      ],
+      "stories": [
+        {
+          "title": "3FS: High Performance Distributed Filesystem",
+          "url": "https://github.com/deepseek-ai/3fs",
+          "score": 21,
+          "comments": 5,
+          "discuss_url": "https://news.ycombinator.com/item?id=50979897"
+        }
+      ],
+      "advisories": [],
+      "counts": [
+        4,
+        1,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
