@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 37991,
+        "forks": 6405,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 28565,
+        "forks": 2284,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "stars": 18608,
+        "forks": 476,
+        "language": "Other"
+      },
+      {
+        "name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 18136,
+        "forks": 2068,
+        "language": "C++"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 9009,
+        "forks": 1118,
+        "language": "C"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 8332,
+        "forks": 911,
+        "language": "Python"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "stars": 7053,
+        "forks": 344,
+        "language": "Python"
+      },
+      {
+        "name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stars": 6942,
+        "forks": 999,
+        "language": "JavaScript"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Anthropic Wants to End Humanity's Good Fortunes",
+        "url": "https://simmsreeve.com/blog/lucky/",
+        "score": 321,
+        "comments": 124,
+        "discuss_url": "https://news.ycombinator.com/item?id=50991352"
+      },
+      {
+        "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics/",
+        "score": 120,
+        "comments": 32,
+        "discuss_url": "https://news.ycombinator.com/item?id=50990663"
+      },
+      {
+        "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+        "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+        "score": 80,
+        "comments": 14,
+        "discuss_url": "https://news.ycombinator.com/item?id=50991112"
+      },
+      {
+        "title": "The Anti-Singularity",
+        "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+        "score": 51,
+        "comments": 12,
+        "discuss_url": "https://news.ycombinator.com/item?id=50991498"
+      },
+      {
+        "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+        "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        "score": 162,
+        "comments": 57,
+        "discuss_url": "https://news.ycombinator.com/item?id=50989948"
+      },
+      {
+        "title": "Darktable 5.8.0 Released",
+        "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+        "score": 68,
+        "comments": 29,
+        "discuss_url": "https://news.ycombinator.com/item?id=50991037"
+      },
+      {
+        "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "score": 10,
+        "comments": 1,
+        "discuss_url": "https://news.ycombinator.com/item?id=50992330"
+      },
+      {
+        "title": "Working on Servo and improving the web platform for everyone",
+        "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "score": 287,
+        "comments": 100,
+        "discuss_url": "https://news.ycombinator.com/item?id=50988234"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-vc62-xp68-3gv8",
+        "cve_id": "CVE-2026-141785",
+        "summary": "Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-vc62-xp68-3gv8"
+      },
+      {
+        "ghsa_id": "GHSA-725r-hm2j-mvg9",
+        "cve_id": "CVE-2026-141809",
+        "summary": "Improper input validation in GPU in Google Chrome prior to 158.0.8127.107 allowed a remote...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-725r-hm2j-mvg9"
+      },
+      {
+        "ghsa_id": "GHSA-39xh-wj5p-ghwm",
+        "cve_id": "CVE-2026-141796",
+        "summary": "Use after free in Skia in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-39xh-wj5p-ghwm"
+      },
+      {
+        "ghsa_id": "GHSA-73xx-856p-vvx3",
+        "cve_id": "CVE-2026-141778",
+        "summary": "Use after free in Skia in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-73xx-856p-vvx3"
+      },
+      {
+        "ghsa_id": "GHSA-fv47-vhvr-f2c5",
+        "cve_id": "CVE-2026-141777",
+        "summary": "Out of bounds write in Dawn in Google Chrome on on Windows prior to 158.0.8127.107 allowed a...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-fv47-vhvr-f2c5"
+      },
+      {
+        "ghsa_id": "GHSA-w3fg-6gf8-p2gg",
+        "cve_id": "CVE-2026-156317",
+        "summary": "Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-w3fg-6gf8-p2gg"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-22",
+  "text": "技术雷达 · 2026-12-22\n\n开源精选：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo\n\n今日热议：Anthropic Wants to End Humanity's Good Fortunes\n\n安全关注：GHSA-vc62-xp68-3gv8 Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-22.html",
+  "brief": {
+    "date": "2026-12-22",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-22.html",
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 37991,
+        "forks": 6405,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 28565,
+        "forks": 2284,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Anthropic Wants to End Humanity's Good Fortunes",
+        "url": "https://simmsreeve.com/blog/lucky/",
+        "score": 321,
+        "comments": 124,
+        "discuss_url": "https://news.ycombinator.com/item?id=50991352"
+      },
+      {
+        "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics/",
+        "score": 120,
+        "comments": 32,
+        "discuss_url": "https://news.ycombinator.com/item?id=50990663"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-vc62-xp68-3gv8",
+        "cve_id": "CVE-2026-141785",
+        "summary": "Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-vc62-xp68-3gv8"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
