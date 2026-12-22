@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 40045,
+        "forks": 6712,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 31372,
+        "forks": 2584,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "stars": 21772,
+        "forks": 601,
+        "language": "Other"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 10493,
+        "forks": 1346,
+        "language": "C"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 8415,
+        "forks": 926,
+        "language": "Python"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "stars": 7640,
+        "forks": 367,
+        "language": "Python"
+      },
+      {
+        "name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stars": 7395,
+        "forks": 1074,
+        "language": "JavaScript"
+      },
+      {
+        "name": "azakhary/humanoit",
+        "url": "https://github.com/azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "stars": 6757,
+        "forks": 975,
+        "language": "JavaScript"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Starship Caught",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "score": 192,
+        "comments": 54,
+        "discuss_url": "https://news.ycombinator.com/item?id=51012156"
+      },
+      {
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "score": 941,
+        "comments": 190,
+        "discuss_url": "https://news.ycombinator.com/item?id=51008586"
+      },
+      {
+        "title": "Ask HN: Are you going to stop using Claude at work?",
+        "url": "https://news.ycombinator.com/item?id=51010756",
+        "score": 360,
+        "comments": 347,
+        "discuss_url": "https://news.ycombinator.com/item?id=51010756"
+      },
+      {
+        "title": "Linux on Apple Silicon M1-M6",
+        "url": "https://aurorasilicon.org/",
+        "score": 603,
+        "comments": 492,
+        "discuss_url": "https://news.ycombinator.com/item?id=51006486"
+      },
+      {
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "score": 1607,
+        "comments": 482,
+        "discuss_url": "https://news.ycombinator.com/item?id=51002442"
+      },
+      {
+        "title": "New York governor vetoes threat to the open web",
+        "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+        "score": 23,
+        "comments": 0,
+        "discuss_url": "https://news.ycombinator.com/item?id=50998293"
+      },
+      {
+        "title": "Endometriosis: A cancer-like phenomenon",
+        "url": "https://www.intechopen.com/chapters/1241764",
+        "score": 416,
+        "comments": 127,
+        "discuss_url": "https://news.ycombinator.com/item?id=51006911"
+      },
+      {
+        "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
+        "url": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
+        "score": 28,
+        "comments": 4,
+        "discuss_url": "https://news.ycombinator.com/item?id=51011715"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-cj6c-8r52-wgg4",
+        "cve_id": "CVE-2026-97386",
+        "summary": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
+      },
+      {
+        "ghsa_id": "GHSA-f4gj-9m66-8rcx",
+        "cve_id": "CVE-2026-63468",
+        "summary": "OpenAM has remote code execution via XACML policy import",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx"
+      },
+      {
+        "ghsa_id": "GHSA-5hgj-6j53-p729",
+        "cve_id": "CVE-2026-62261",
+        "summary": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5hgj-6j53-p729"
+      },
+      {
+        "ghsa_id": "GHSA-jg5c-8mvg-5wph",
+        "cve_id": "CVE-2026-145650",
+        "summary": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph"
+      },
+      {
+        "ghsa_id": "GHSA-6454-5x88-m6jw",
+        "cve_id": "CVE-2026-93606",
+        "summary": "vm2 host Promise species handling allows sandbox escape",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw"
+      },
+      {
+        "ghsa_id": "GHSA-j89j-5m6r-cr2q",
+        "cve_id": "CVE-2026-93603",
+        "summary": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-23",
+  "text": "技术雷达 · 2026-12-23\n\n开源精选：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo\n\n今日热议：Starship Caught\n\n安全关注：GHSA-cj6c-8r52-wgg4 AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-23.html",
+  "brief": {
+    "date": "2026-12-23",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-23.html",
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 40045,
+        "forks": 6712,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 31372,
+        "forks": 2584,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Starship Caught",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "score": 192,
+        "comments": 54,
+        "discuss_url": "https://news.ycombinator.com/item?id=51012156"
+      },
+      {
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "score": 941,
+        "comments": 190,
+        "discuss_url": "https://news.ycombinator.com/item?id=51008586"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-cj6c-8r52-wgg4",
+        "cve_id": "CVE-2026-97386",
+        "summary": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
