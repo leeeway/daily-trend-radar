@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 41472,
+        "forks": 6932,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 32312,
+        "forks": 2694,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "stars": 23359,
+        "forks": 651,
+        "language": "Other"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 10985,
+        "forks": 1453,
+        "language": "C"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "stars": 7908,
+        "forks": 378,
+        "language": "Python"
+      },
+      {
+        "name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stars": 7812,
+        "forks": 1153,
+        "language": "JavaScript"
+      },
+      {
+        "name": "azakhary/humanoit",
+        "url": "https://github.com/azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "stars": 7171,
+        "forks": 1055,
+        "language": "JavaScript"
+      },
+      {
+        "name": "anomalyco/blood",
+        "url": "https://github.com/anomalyco/blood",
+        "description": "A stupidly fast language for building anything.",
+        "stars": 6779,
+        "forks": 201,
+        "language": "C"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/",
+        "score": 519,
+        "comments": 90,
+        "discuss_url": "https://news.ycombinator.com/item?id=51025885"
+      },
+      {
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "score": 149,
+        "comments": 67,
+        "discuss_url": "https://news.ycombinator.com/item?id=51026332"
+      },
+      {
+        "title": "Beating optimized CUDA with ordinary Rust",
+        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "score": 192,
+        "comments": 86,
+        "discuss_url": "https://news.ycombinator.com/item?id=51025260"
+      },
+      {
+        "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+        "url": "https://gpumart.com/listings",
+        "score": 19,
+        "comments": 23,
+        "discuss_url": "https://news.ycombinator.com/item?id=51027798"
+      },
+      {
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
+        "score": 264,
+        "comments": 74,
+        "discuss_url": "https://news.ycombinator.com/item?id=51022963"
+      },
+      {
+        "title": "What happened to SkyMall's IP addresses?",
+        "url": "https://quin.fyi/posts/skymall.html",
+        "score": 52,
+        "comments": 13,
+        "discuss_url": "https://news.ycombinator.com/item?id=51026488"
+      },
+      {
+        "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+        "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+        "score": 74,
+        "comments": 46,
+        "discuss_url": "https://news.ycombinator.com/item?id=51027369"
+      },
+      {
+        "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+        "url": "https://github.com/manurueda/dardo",
+        "score": 23,
+        "comments": 3,
+        "discuss_url": "https://news.ycombinator.com/item?id=51011192"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-xcj4-pmqv-jgm4",
+        "cve_id": "CVE-2026-158986",
+        "summary": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xcj4-pmqv-jgm4"
+      },
+      {
+        "ghsa_id": "GHSA-qrmm-8c25-5x6w",
+        "cve_id": "CVE-2026-158987",
+        "summary": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qrmm-8c25-5x6w"
+      },
+      {
+        "ghsa_id": "GHSA-mgv7-cjq4-gvjm",
+        "cve_id": "CVE-2026-158947",
+        "summary": "CocoIndex 1.0.0-alpha.7 before 1.0.4 contains an sql injection vulnerability in its Postgres and...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-mgv7-cjq4-gvjm"
+      },
+      {
+        "ghsa_id": "GHSA-62xx-c6q9-w96c",
+        "cve_id": "CVE-2026-158933",
+        "summary": "Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0 before 4.12.35, 4.13...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-62xx-c6q9-w96c"
+      },
+      {
+        "ghsa_id": "GHSA-hrw9-chj6-6mqw",
+        "cve_id": "CVE-2026-158540",
+        "summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-hrw9-chj6-6mqw"
+      },
+      {
+        "ghsa_id": "GHSA-vgw8-767r-mgx6",
+        "cve_id": "CVE-2026-158539",
+        "summary": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-vgw8-767r-mgx6"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-24",
+  "text": "技术雷达 · 2026-12-24\n\n开源精选：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo\n\n今日热议：Shellvetica\n\n安全关注：GHSA-xcj4-pmqv-jgm4 goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-24.html",
+  "brief": {
+    "date": "2026-12-24",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-24.html",
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 41472,
+        "forks": 6932,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 32312,
+        "forks": 2694,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/",
+        "score": 519,
+        "comments": 90,
+        "discuss_url": "https://news.ycombinator.com/item?id=51025885"
+      },
+      {
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "score": 149,
+        "comments": 67,
+        "discuss_url": "https://news.ycombinator.com/item?id=51026332"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-xcj4-pmqv-jgm4",
+        "cve_id": "CVE-2026-158986",
+        "summary": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xcj4-pmqv-jgm4"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
