@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-24",
+  "delivered": {
+    "企业微信": "2026-12-23T20:10:17.268647+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-24",
+    "text": "技术雷达 · 2026-12-24\n\n关注精选命中：3 个开源项目 / 3 条热议 / 0 条安全公告\n\n开源发现：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\n\nhttps://github.com/walidboulanouar/freefall\n\n开源发现：anthropics/rattle\n\n暂无项目描述\n\nhttps://github.com/anthropics/rattle\n\n开发者热议：Beating optimized CUDA with ordinary Rust\n\nhttps://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/\n\n开发者热议：Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n\nhttps://github.com/erfanzar/inferrex\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-24.html",
+    "brief": {
+      "date": "2026-12-24",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-24.html",
+      "repos": [
+        {
+          "name": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "stars": 41472,
+          "forks": 6932,
+          "language": "Python"
+        },
+        {
+          "name": "anthropics/rattle",
+          "url": "https://github.com/anthropics/rattle",
+          "description": "暂无项目描述",
+          "stars": 32312,
+          "forks": 2694,
+          "language": "Rust"
+        }
+      ],
+      "stories": [
+        {
+          "title": "Beating optimized CUDA with ordinary Rust",
+          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+          "score": 192,
+          "comments": 86,
+          "discuss_url": "https://news.ycombinator.com/item?id=51025260"
+        },
+        {
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "score": 264,
+          "comments": 74,
+          "discuss_url": "https://news.ycombinator.com/item?id=51022963"
+        }
+      ],
+      "advisories": [],
+      "counts": [
+        3,
+        3,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
