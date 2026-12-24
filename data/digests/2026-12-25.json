@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 42596,
+        "forks": 7106,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 32889,
+        "forks": 2750,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "stars": 24042,
+        "forks": 677,
+        "language": "Other"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 11256,
+        "forks": 1497,
+        "language": "C"
+      },
+      {
+        "name": "anomalyco/blood",
+        "url": "https://github.com/anomalyco/blood",
+        "description": "A stupidly fast language for building anything.",
+        "stars": 9405,
+        "forks": 321,
+        "language": "C"
+      },
+      {
+        "name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stars": 8105,
+        "forks": 1210,
+        "language": "JavaScript"
+      },
+      {
+        "name": "azakhary/humanoit",
+        "url": "https://github.com/azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "stars": 7544,
+        "forks": 1109,
+        "language": "JavaScript"
+      },
+      {
+        "name": "lymvista/DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+        "stars": 6096,
+        "forks": 687,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "score": 363,
+        "comments": 158,
+        "discuss_url": "https://news.ycombinator.com/item?id=51027595"
+      },
+      {
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "score": 302,
+        "comments": 133,
+        "discuss_url": "https://news.ycombinator.com/item?id=51039008"
+      },
+      {
+        "title": "Getting Started with Open Models",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+        "score": 150,
+        "comments": 18,
+        "discuss_url": "https://news.ycombinator.com/item?id=50991550"
+      },
+      {
+        "title": "An Ode to Header Files",
+        "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+        "score": 49,
+        "comments": 25,
+        "discuss_url": "https://news.ycombinator.com/item?id=51041097"
+      },
+      {
+        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+        "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+        "score": 105,
+        "comments": 35,
+        "discuss_url": "https://news.ycombinator.com/item?id=51040075"
+      },
+      {
+        "title": "The App Store and the end of software scarcity",
+        "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+        "score": 45,
+        "comments": 33,
+        "discuss_url": "https://news.ycombinator.com/item?id=51040683"
+      },
+      {
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "score": 468,
+        "comments": 914,
+        "discuss_url": "https://news.ycombinator.com/item?id=51036098"
+      },
+      {
+        "title": "Show HN: Say Sans – see how English sounds",
+        "url": "https://adam.am/saysans/",
+        "score": 65,
+        "comments": 36,
+        "discuss_url": "https://news.ycombinator.com/item?id=51028540"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-rgvj-6gj7-hgvm",
+        "cve_id": "CVE-2026-159443",
+        "summary": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-rgvj-6gj7-hgvm"
+      },
+      {
+        "ghsa_id": "GHSA-84c3-5pcr-w987",
+        "cve_id": "CVE-2026-159426",
+        "summary": "Certimate through 0.4.42 contains a key exchange without entity authentication vulnerability that...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-84c3-5pcr-w987"
+      },
+      {
+        "ghsa_id": "GHSA-8rmr-2q87-phm5",
+        "cve_id": "CVE-2026-159425",
+        "summary": "Certimate before 0.4.41 contains an improper certificate validation vulnerability in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-8rmr-2q87-phm5"
+      },
+      {
+        "ghsa_id": "GHSA-4wh8-6h37-7xp6",
+        "cve_id": "CVE-2026-159420",
+        "summary": "Convex Auth before 0.0.100 contains an improper restriction of excessive authentication attempts...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-4wh8-6h37-7xp6"
+      },
+      {
+        "ghsa_id": "GHSA-wj3r-v429-hfr3",
+        "cve_id": "CVE-2026-159421",
+        "summary": "Convex Auth 0.0.25 before 0.0.98 contains an improper restriction of excessive authentication...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-wj3r-v429-hfr3"
+      },
+      {
+        "ghsa_id": "GHSA-6g8q-4fh4-w8j2",
+        "cve_id": "CVE-2026-159417",
+        "summary": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6g8q-4fh4-w8j2"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-25",
+  "text": "技术雷达 · 2026-12-25\n\n开源精选：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo\n\n今日热议：Open-source AI backers are organizing for a Washington fight\n\n安全关注：GHSA-rgvj-6gj7-hgvm facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-25.html",
+  "brief": {
+    "date": "2026-12-25",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-25.html",
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 42596,
+        "forks": 7106,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 32889,
+        "forks": 2750,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "score": 363,
+        "comments": 158,
+        "discuss_url": "https://news.ycombinator.com/item?id=51027595"
+      },
+      {
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "score": 302,
+        "comments": 133,
+        "discuss_url": "https://news.ycombinator.com/item?id=51039008"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-rgvj-6gj7-hgvm",
+        "cve_id": "CVE-2026-159443",
+        "summary": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-rgvj-6gj7-hgvm"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
