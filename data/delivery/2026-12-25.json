@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-25",
+  "delivered": {
+    "企业微信": "2026-12-24T20:13:38.977945+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-25",
+    "text": "技术雷达 · 2026-12-25\n\n关注精选命中：3 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\n\nhttps://github.com/walidboulanouar/freefall\n\n开源发现：anthropics/rattle\n\n暂无项目描述\n\nhttps://github.com/anthropics/rattle\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-25.html",
+    "brief": {
+      "date": "2026-12-25",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-25.html",
+      "repos": [
+        {
+          "name": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "stars": 42596,
+          "forks": 7106,
+          "language": "Python"
+        },
+        {
+          "name": "anthropics/rattle",
+          "url": "https://github.com/anthropics/rattle",
+          "description": "暂无项目描述",
+          "stars": 32889,
+          "forks": 2750,
+          "language": "Rust"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        3,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
