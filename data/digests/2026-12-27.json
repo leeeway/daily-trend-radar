@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 44318,
+        "forks": 7345,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 33487,
+        "forks": 2842,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "stars": 25123,
+        "forks": 716,
+        "language": "Other"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 11851,
+        "forks": 1613,
+        "language": "C"
+      },
+      {
+        "name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stars": 8781,
+        "forks": 1329,
+        "language": "JavaScript"
+      },
+      {
+        "name": "azakhary/humanoit",
+        "url": "https://github.com/azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "stars": 8028,
+        "forks": 1171,
+        "language": "JavaScript"
+      },
+      {
+        "name": "lymvista/DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+        "stars": 6503,
+        "forks": 742,
+        "language": "Rust"
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 6094,
+        "forks": 962,
+        "language": "Go"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "score": 342,
+        "comments": 131,
+        "discuss_url": "https://news.ycombinator.com/item?id=51062875"
+      },
+      {
+        "title": "Everyone is building something and no one is using anything",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "score": 645,
+        "comments": 451,
+        "discuss_url": "https://news.ycombinator.com/item?id=51061881"
+      },
+      {
+        "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+        "score": 66,
+        "comments": 1,
+        "discuss_url": "https://news.ycombinator.com/item?id=51055663"
+      },
+      {
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+        "score": 45,
+        "comments": 2,
+        "discuss_url": "https://news.ycombinator.com/item?id=51063954"
+      },
+      {
+        "title": "Global Blackboard service outage due to security incident",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+        "score": 72,
+        "comments": 21,
+        "discuss_url": "https://news.ycombinator.com/item?id=51062716"
+      },
+      {
+        "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+        "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+        "score": 49,
+        "comments": 0,
+        "discuss_url": "https://news.ycombinator.com/item?id=51057952"
+      },
+      {
+        "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+        "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+        "score": 31,
+        "comments": 2,
+        "discuss_url": "https://news.ycombinator.com/item?id=51063915"
+      },
+      {
+        "title": "Simpler, Faster, Alternative to Nix",
+        "url": "https://namios.dev/#",
+        "score": 242,
+        "comments": 119,
+        "discuss_url": "https://news.ycombinator.com/item?id=51060641"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-2xxw-q9h2-4jjp",
+        "cve_id": "CVE-2026-156691",
+        "summary": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-2xxw-q9h2-4jjp"
+      },
+      {
+        "ghsa_id": "GHSA-cfj3-6r8r-6p32",
+        "cve_id": "CVE-2026-156692",
+        "summary": "Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-cfj3-6r8r-6p32"
+      },
+      {
+        "ghsa_id": "GHSA-qjfx-rf3x-g6pf",
+        "cve_id": "CVE-2026-160235",
+        "summary": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-qjfx-rf3x-g6pf"
+      },
+      {
+        "ghsa_id": "GHSA-gx24-chx3-86w3",
+        "cve_id": "CVE-2026-160227",
+        "summary": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-gx24-chx3-86w3"
+      },
+      {
+        "ghsa_id": "GHSA-pjx3-wwpg-vwg8",
+        "cve_id": "CVE-2026-160222",
+        "summary": "Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-pjx3-wwpg-vwg8"
+      },
+      {
+        "ghsa_id": "GHSA-5qv8-vxc5-3729",
+        "cve_id": "CVE-2026-160212",
+        "summary": "MySqlConnector 2.4.0 before 3.1.0 contains an improper certificate validation vulnerability in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5qv8-vxc5-3729"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-27",
+  "text": "技术雷达 · 2026-12-27\n\n开源精选：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo\n\n今日热议：Frontier AI arrives in laptop-sized open models approximately 11 months later\n\n安全关注：GHSA-2xxw-q9h2-4jjp Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-27.html",
+  "brief": {
+    "date": "2026-12-27",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-27.html",
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 44318,
+        "forks": 7345,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 33487,
+        "forks": 2842,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "score": 342,
+        "comments": 131,
+        "discuss_url": "https://news.ycombinator.com/item?id=51062875"
+      },
+      {
+        "title": "Everyone is building something and no one is using anything",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "score": 645,
+        "comments": 451,
+        "discuss_url": "https://news.ycombinator.com/item?id=51061881"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-2xxw-q9h2-4jjp",
+        "cve_id": "CVE-2026-156691",
+        "summary": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-2xxw-q9h2-4jjp"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
