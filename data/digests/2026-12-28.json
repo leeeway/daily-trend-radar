@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 45257,
+        "forks": 7463,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 33759,
+        "forks": 2883,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "stars": 25458,
+        "forks": 730,
+        "language": "Other"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 12044,
+        "forks": 1649,
+        "language": "C"
+      },
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 8348,
+        "forks": 870,
+        "language": "Rust"
+      },
+      {
+        "name": "azakhary/humanoit",
+        "url": "https://github.com/azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "stars": 8215,
+        "forks": 1206,
+        "language": "JavaScript"
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 6773,
+        "forks": 1052,
+        "language": "Go"
+      },
+      {
+        "name": "lymvista/DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+        "stars": 6658,
+        "forks": 758,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "score": 157,
+        "comments": 35,
+        "discuss_url": "https://news.ycombinator.com/item?id=51075712"
+      },
+      {
+        "title": "Pulling Up the Ladder, Locking Down the Future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "score": 257,
+        "comments": 112,
+        "discuss_url": "https://news.ycombinator.com/item?id=51074546"
+      },
+      {
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "score": 231,
+        "comments": 158,
+        "discuss_url": "https://news.ycombinator.com/item?id=51073598"
+      },
+      {
+        "title": "New Collision Attacks on SHA-512",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "score": 419,
+        "comments": 138,
+        "discuss_url": "https://news.ycombinator.com/item?id=51072633"
+      },
+      {
+        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+        "url": "https://tinyapps.org/",
+        "score": 210,
+        "comments": 25,
+        "discuss_url": "https://news.ycombinator.com/item?id=51073734"
+      },
+      {
+        "title": "Model_Citizens: 40th Chaos Communication Congress",
+        "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+        "score": 112,
+        "comments": 52,
+        "discuss_url": "https://news.ycombinator.com/item?id=51074580"
+      },
+      {
+        "title": "Asahi Linux Progress Linux 7.4",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "score": 345,
+        "comments": 139,
+        "discuss_url": "https://news.ycombinator.com/item?id=51072336"
+      },
+      {
+        "title": "I spent 4 days trying to fake a human mouse",
+        "url": "https://sylvestre.dev/blog/human-mouse-movement",
+        "score": 256,
+        "comments": 69,
+        "discuss_url": "https://news.ycombinator.com/item?id=51035710"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-r8jw-5g4v-x3xr",
+        "cve_id": "CVE-2026-160579",
+        "summary": "NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-r8jw-5g4v-x3xr"
+      },
+      {
+        "ghsa_id": "GHSA-f6g8-jx5m-rw27",
+        "cve_id": "CVE-2026-160567",
+        "summary": "OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-f6g8-jx5m-rw27"
+      },
+      {
+        "ghsa_id": "GHSA-8fhp-69x5-fvfq",
+        "cve_id": "CVE-2026-160555",
+        "summary": "brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-8fhp-69x5-fvfq"
+      },
+      {
+        "ghsa_id": "GHSA-xx92-3f8x-4wxj",
+        "cve_id": "CVE-2026-160551",
+        "summary": "SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xx92-3f8x-4wxj"
+      },
+      {
+        "ghsa_id": "GHSA-vrw7-x4vj-g994",
+        "cve_id": "CVE-2026-160180",
+        "summary": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-vrw7-x4vj-g994"
+      },
+      {
+        "ghsa_id": "GHSA-mpmf-mqgp-4rr6",
+        "cve_id": "CVE-2026-160176",
+        "summary": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-mpmf-mqgp-4rr6"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-28",
+  "text": "技术雷达 · 2026-12-28\n\n开源精选：walidboulanouar/freefall\n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo\n\n今日热议：JSON Huang: an algorithm for parsing JSON on GPUs\n\n安全关注：GHSA-r8jw-5g4v-x3xr NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-28.html",
+  "brief": {
+    "date": "2026-12-28",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-28.html",
+    "repos": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 45257,
+        "forks": 7463,
+        "language": "Python"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 33759,
+        "forks": 2883,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "score": 157,
+        "comments": 35,
+        "discuss_url": "https://news.ycombinator.com/item?id=51075712"
+      },
+      {
+        "title": "Pulling Up the Ladder, Locking Down the Future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "score": 257,
+        "comments": 112,
+        "discuss_url": "https://news.ycombinator.com/item?id=51074546"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-r8jw-5g4v-x3xr",
+        "cve_id": "CVE-2026-160579",
+        "summary": "NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-r8jw-5g4v-x3xr"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
