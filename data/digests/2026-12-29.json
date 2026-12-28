@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 34043,
+        "forks": 2920,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+        "stars": 25785,
+        "forks": 739,
+        "language": "Other"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 12193,
+        "forks": 1666,
+        "language": "C"
+      },
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 10319,
+        "forks": 1096,
+        "language": "Rust"
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 7628,
+        "forks": 1173,
+        "language": "Go"
+      },
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "stars": 5922,
+        "forks": 604,
+        "language": "Python"
+      },
+      {
+        "name": "anomalyco/bloodshot",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stars": 5514,
+        "forks": 289,
+        "language": "C"
+      },
+      {
+        "name": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+        "stars": 4555,
+        "forks": 419,
+        "language": "Python"
+      }
+    ],
+    "stories": [
+      {
+        "title": "OpenSSH 10.7",
+        "url": "https://www.openssh.org/releasenotes.html",
+        "score": 319,
+        "comments": 62,
+        "discuss_url": "https://news.ycombinator.com/item?id=51087429"
+      },
+      {
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
+        "score": 17,
+        "comments": 1,
+        "discuss_url": "https://news.ycombinator.com/item?id=51090336"
+      },
+      {
+        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+        "score": 130,
+        "comments": 14,
+        "discuss_url": "https://news.ycombinator.com/item?id=51086990"
+      },
+      {
+        "title": "Anthropic is stealing researchers' work and banning their accounts?",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "score": 882,
+        "comments": 268,
+        "discuss_url": "https://news.ycombinator.com/item?id=51086611"
+      },
+      {
+        "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+        "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+        "score": 72,
+        "comments": 34,
+        "discuss_url": "https://news.ycombinator.com/item?id=51036649"
+      },
+      {
+        "title": "QBasically",
+        "url": "https://www.qbasically.com/",
+        "score": 48,
+        "comments": 11,
+        "discuss_url": "https://news.ycombinator.com/item?id=51089265"
+      },
+      {
+        "title": "Magic the Gathering and D&D staff have unionized",
+        "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+        "score": 118,
+        "comments": 37,
+        "discuss_url": "https://news.ycombinator.com/item?id=51089303"
+      },
+      {
+        "title": "Writing Leads to Thinking",
+        "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+        "score": 684,
+        "comments": 157,
+        "discuss_url": "https://news.ycombinator.com/item?id=51081074"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-hh8p-4j5f-2xf6",
+        "cve_id": "CVE-2026-145722",
+        "summary": "Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva)...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-hh8p-4j5f-2xf6"
+      },
+      {
+        "ghsa_id": "GHSA-655q-w48x-32qq",
+        "cve_id": "CVE-2026-140888",
+        "summary": "Insufficient encryption controls in HCL Digital Experience Compose could enable user...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-655q-w48x-32qq"
+      },
+      {
+        "ghsa_id": "GHSA-c5c2-f2fx-c9mc",
+        "cve_id": "CVE-2026-140889",
+        "summary": "In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-c5c2-f2fx-c9mc"
+      },
+      {
+        "ghsa_id": "GHSA-jqj9-8f43-w8gw",
+        "cve_id": "CVE-2026-157948",
+        "summary": "Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-jqj9-8f43-w8gw"
+      },
+      {
+        "ghsa_id": "GHSA-m5fv-m46m-8p7r",
+        "cve_id": "CVE-2026-157923",
+        "summary": "Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio+...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-m5fv-m46m-8p7r"
+      },
+      {
+        "ghsa_id": "GHSA-x23g-ff6p-28qw",
+        "cve_id": "CVE-2026-149663",
+        "summary": "Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-x23g-ff6p-28qw"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-29",
+  "text": "技术雷达 · 2026-12-29\n\n开源精选：anthropics/rattle\n\n暂无项目描述\n\n今日热议：OpenSSH 10.7\n\n安全关注：GHSA-hh8p-4j5f-2xf6 Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva)...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-29.html",
+  "brief": {
+    "date": "2026-12-29",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-29.html",
+    "repos": [
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 34043,
+        "forks": 2920,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+        "stars": 25785,
+        "forks": 739,
+        "language": "Other"
+      }
+    ],
+    "stories": [
+      {
+        "title": "OpenSSH 10.7",
+        "url": "https://www.openssh.org/releasenotes.html",
+        "score": 319,
+        "comments": 62,
+        "discuss_url": "https://news.ycombinator.com/item?id=51087429"
+      },
+      {
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
+        "score": 17,
+        "comments": 1,
+        "discuss_url": "https://news.ycombinator.com/item?id=51090336"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-hh8p-4j5f-2xf6",
+        "cve_id": "CVE-2026-145722",
+        "summary": "Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva)...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-hh8p-4j5f-2xf6"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
