@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-30",
+  "delivered": {
+    "企业微信": "2026-12-30T07:11:02.507363+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2026-12-30",
+    "text": "技术雷达 · 2026-12-30\n\n关注精选命中：4 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：anthropics/rattle\n\n暂无项目描述\n\nhttps://github.com/anthropics/rattle\n\n开源发现：fursonek/smooth\n\nA bar, home panel, Start and window switcher for Windows 11, written in Rust\n\nhttps://github.com/fursonek/smooth\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-30.html",
+    "brief": {
+      "date": "2026-12-30",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-30.html",
+      "repos": [
+        {
+          "name": "anthropics/rattle",
+          "url": "https://github.com/anthropics/rattle",
+          "description": "暂无项目描述",
+          "stars": 34416,
+          "forks": 2974,
+          "language": "Rust"
+        },
+        {
+          "name": "fursonek/smooth",
+          "url": "https://github.com/fursonek/smooth",
+          "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+          "stars": 12428,
+          "forks": 1362,
+          "language": "Rust"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        4,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
