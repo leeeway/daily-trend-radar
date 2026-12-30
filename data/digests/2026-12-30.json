@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 34416,
+        "forks": 2974,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+        "stars": 26170,
+        "forks": 750,
+        "language": "Other"
+      },
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 12428,
+        "forks": 1362,
+        "language": "Rust"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 12378,
+        "forks": 1688,
+        "language": "C"
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 8144,
+        "forks": 1297,
+        "language": "Go"
+      },
+      {
+        "name": "anomalyco/bloodshot",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stars": 7105,
+        "forks": 416,
+        "language": "C"
+      },
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "stars": 6433,
+        "forks": 729,
+        "language": "Python"
+      },
+      {
+        "name": "context-dot-dev/blood-browser",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "stars": 5102,
+        "forks": 385,
+        "language": "JavaScript"
+      }
+    ],
+    "stories": [
+      {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "score": 1000,
+        "comments": 412,
+        "discuss_url": "https://news.ycombinator.com/item?id=51109070"
+      },
+      {
+        "title": "France's National Assembly website defaced",
+        "url": "https://www.assemblee-nationale.fr/",
+        "score": 106,
+        "comments": 20,
+        "discuss_url": "https://news.ycombinator.com/item?id=51114179"
+      },
+      {
+        "title": "Ask HN: Best short but information dense books?",
+        "url": "https://news.ycombinator.com/item?id=51109767",
+        "score": 491,
+        "comments": 352,
+        "discuss_url": "https://news.ycombinator.com/item?id=51109767"
+      },
+      {
+        "title": "Beating Neural Nets with Code",
+        "url": "https://trinkle23897.github.io/beating-neural-nets/",
+        "score": 11,
+        "comments": 1,
+        "discuss_url": "https://news.ycombinator.com/item?id=51115249"
+      },
+      {
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "score": 238,
+        "comments": 23,
+        "discuss_url": "https://news.ycombinator.com/item?id=51111927"
+      },
+      {
+        "title": "Europe's Electricity, Live",
+        "url": "https://380kv.eu/",
+        "score": 671,
+        "comments": 278,
+        "discuss_url": "https://news.ycombinator.com/item?id=51106419"
+      },
+      {
+        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+        "score": 271,
+        "comments": 34,
+        "discuss_url": "https://news.ycombinator.com/item?id=51106581"
+      },
+      {
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "score": 179,
+        "comments": 76,
+        "discuss_url": "https://news.ycombinator.com/item?id=51114459"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-pvjq-7xpg-rgwc",
+        "cve_id": "CVE-2023-54432",
+        "summary": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-pvjq-7xpg-rgwc"
+      },
+      {
+        "ghsa_id": "GHSA-xwp2-qq8q-mgqw",
+        "cve_id": "CVE-2026-161538",
+        "summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-xwp2-qq8q-mgqw"
+      },
+      {
+        "ghsa_id": "GHSA-98fc-745c-cx8v",
+        "cve_id": "CVE-2026-161581",
+        "summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-98fc-745c-cx8v"
+      },
+      {
+        "ghsa_id": "GHSA-6969-qphr-mq86",
+        "cve_id": "CVE-2026-161531",
+        "summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6969-qphr-mq86"
+      },
+      {
+        "ghsa_id": "GHSA-6h5m-cj6g-gp4p",
+        "cve_id": "CVE-2026-162164",
+        "summary": "Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6h5m-cj6g-gp4p"
+      },
+      {
+        "ghsa_id": "GHSA-x662-g59m-m83m",
+        "cve_id": "CVE-2026-162163",
+        "summary": "Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-x662-g59m-m83m"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-30",
+  "text": "技术雷达 · 2026-12-30\n\n开源精选：anthropics/rattle\n\n暂无项目描述\n\n今日热议：A 26-year-old glibc bug that gives you root without a password\n\n安全关注：GHSA-pvjq-7xpg-rgwc PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-30.html",
+  "brief": {
+    "date": "2026-12-30",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-30.html",
+    "repos": [
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "暂无项目描述",
+        "stars": 34416,
+        "forks": 2974,
+        "language": "Rust"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+        "stars": 26170,
+        "forks": 750,
+        "language": "Other"
+      }
+    ],
+    "stories": [
+      {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "score": 1000,
+        "comments": 412,
+        "discuss_url": "https://news.ycombinator.com/item?id=51109070"
+      },
+      {
+        "title": "France's National Assembly website defaced",
+        "url": "https://www.assemblee-nationale.fr/",
+        "score": 106,
+        "comments": 20,
+        "discuss_url": "https://news.ycombinator.com/item?id=51114179"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-pvjq-7xpg-rgwc",
+        "cve_id": "CVE-2023-54432",
+        "summary": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-pvjq-7xpg-rgwc"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
