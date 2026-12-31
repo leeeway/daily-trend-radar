@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+        "stars": 26477,
+        "forks": 763,
+        "language": "Other"
+      },
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 13550,
+        "forks": 1475,
+        "language": "Rust"
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 8357,
+        "forks": 1345,
+        "language": "Go"
+      },
+      {
+        "name": "anomalyco/bloodshot",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stars": 7920,
+        "forks": 482,
+        "language": "C"
+      },
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "stars": 6758,
+        "forks": 755,
+        "language": "Python"
+      },
+      {
+        "name": "context-dot-dev/blood-browser",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "stars": 5650,
+        "forks": 446,
+        "language": "JavaScript"
+      },
+      {
+        "name": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+        "stars": 5320,
+        "forks": 508,
+        "language": "Python"
+      },
+      {
+        "name": "zhinea/tinydroid",
+        "url": "https://github.com/zhinea/tinydroid",
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+        "stars": 3931,
+        "forks": 436,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "score": 500,
+        "comments": 320,
+        "discuss_url": "https://news.ycombinator.com/item?id=51125724"
+      },
+      {
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/",
+        "score": 1069,
+        "comments": 493,
+        "discuss_url": "https://news.ycombinator.com/item?id=51120999"
+      },
+      {
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://www.jonathanlhuang.com/llms/",
+        "score": 926,
+        "comments": 194,
+        "discuss_url": "https://news.ycombinator.com/item?id=51120884"
+      },
+      {
+        "title": "Computer, Please",
+        "url": "https://computerplease.dev/",
+        "score": 143,
+        "comments": 42,
+        "discuss_url": "https://news.ycombinator.com/item?id=51127216"
+      },
+      {
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "score": 493,
+        "comments": 153,
+        "discuss_url": "https://news.ycombinator.com/item?id=51120843"
+      },
+      {
+        "title": "Down the USB-C rabbit hole",
+        "url": "https://chuck.is/usb-c/",
+        "score": 389,
+        "comments": 235,
+        "discuss_url": "https://news.ycombinator.com/item?id=51121362"
+      },
+      {
+        "title": "Why I love Julia",
+        "url": "https://blog.ofdisorder.de/blogs/006.html",
+        "score": 129,
+        "comments": 52,
+        "discuss_url": "https://news.ycombinator.com/item?id=51116563"
+      },
+      {
+        "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+        "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+        "score": 153,
+        "comments": 45,
+        "discuss_url": "https://news.ycombinator.com/item?id=51125212"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-5h94-rqv2-pghv",
+        "cve_id": "CVE-2026-162635",
+        "summary": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5h94-rqv2-pghv"
+      },
+      {
+        "ghsa_id": "GHSA-w886-qj3c-gpvf",
+        "cve_id": "CVE-2026-162920",
+        "summary": "Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-w886-qj3c-gpvf"
+      },
+      {
+        "ghsa_id": "GHSA-8fgv-m7jq-m7vm",
+        "cve_id": "CVE-2026-52351",
+        "summary": "ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists....",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-8fgv-m7jq-m7vm"
+      },
+      {
+        "ghsa_id": "GHSA-8v62-6wcm-w2qm",
+        "cve_id": "CVE-2026-162918",
+        "summary": "OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-8v62-6wcm-w2qm"
+      },
+      {
+        "ghsa_id": "GHSA-jp2p-23rx-2w89",
+        "cve_id": "CVE-2026-162911",
+        "summary": "MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-jp2p-23rx-2w89"
+      },
+      {
+        "ghsa_id": "GHSA-6p98-4g4h-g4h3",
+        "cve_id": "CVE-2026-162910",
+        "summary": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-6p98-4g4h-g4h3"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2026-12-31",
+  "text": "技术雷达 · 2026-12-31\n\n开源精选：the-shop/mitnc\n\nMIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI\n\n今日热议：Cryptographic Algorithm Transitions\n\n安全关注：GHSA-5h94-rqv2-pghv A weakness has been identified in Libre Space Foundation upsat-ecss-services up to...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2026-12-31.html",
+  "brief": {
+    "date": "2026-12-31",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2026-12-31.html",
+    "repos": [
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+        "stars": 26477,
+        "forks": 763,
+        "language": "Other"
+      },
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 13550,
+        "forks": 1475,
+        "language": "Rust"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "score": 500,
+        "comments": 320,
+        "discuss_url": "https://news.ycombinator.com/item?id=51125724"
+      },
+      {
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/",
+        "score": 1069,
+        "comments": 493,
+        "discuss_url": "https://news.ycombinator.com/item?id=51120999"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-5h94-rqv2-pghv",
+        "cve_id": "CVE-2026-162635",
+        "summary": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-5h94-rqv2-pghv"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
