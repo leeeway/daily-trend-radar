@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-01",
+  "delivered": {
+    "企业微信": "2027-01-01T07:15:37.096059+00:00"
+  },
+  "skipped": {},
+  "selection": {
+    "title": "技术雷达 · 2027-01-01",
+    "text": "技术雷达 · 2027-01-01\n\n关注精选命中：4 个开源项目 / 0 条热议 / 0 条安全公告\n\n开源发现：fursonek/smooth\n\nA bar, home panel, Start and window switcher for Windows 11, written in Rust\n\nhttps://github.com/fursonek/smooth\n\n开源发现：yetone/alma\n\nAI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android\n\nhttps://github.com/yetone/alma\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2027-01-01.html",
+    "brief": {
+      "date": "2027-01-01",
+      "url": "https://leeeway.github.io/daily-trend-radar/daily/2027-01-01.html",
+      "repos": [
+        {
+          "name": "fursonek/smooth",
+          "url": "https://github.com/fursonek/smooth",
+          "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+          "stars": 14402,
+          "forks": 1556,
+          "language": "Rust"
+        },
+        {
+          "name": "yetone/alma",
+          "url": "https://github.com/yetone/alma",
+          "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "stars": 8513,
+          "forks": 1378,
+          "language": "Go"
+        }
+      ],
+      "stories": [],
+      "advisories": [],
+      "counts": [
+        4,
+        0,
+        0
+      ],
+      "personalized": true
+    }
+  }
+}
