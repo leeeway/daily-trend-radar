@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "items": {
+    "repos": [
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 15792,
+        "forks": 1709,
+        "language": "Rust"
+      },
+      {
+        "name": "anomalyco/bloodshot",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stars": 9294,
+        "forks": 615,
+        "language": "C"
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 8645,
+        "forks": 1410,
+        "language": "Go"
+      },
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "stars": 7137,
+        "forks": 786,
+        "language": "Python"
+      },
+      {
+        "name": "context-dot-dev/blood-browser",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "stars": 6456,
+        "forks": 543,
+        "language": "JavaScript"
+      },
+      {
+        "name": "zhinea/tinydroid",
+        "url": "https://github.com/zhinea/tinydroid",
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+        "stars": 5682,
+        "forks": 579,
+        "language": "Rust"
+      },
+      {
+        "name": "DeadInternetStudios/wet-pixels",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+        "stars": 5540,
+        "forks": 280,
+        "language": "Python"
+      },
+      {
+        "name": "everettjf/PocketNT",
+        "url": "https://github.com/everettjf/PocketNT",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "stars": 5478,
+        "forks": 413,
+        "language": "C++"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+        "score": 380,
+        "comments": 59,
+        "discuss_url": "https://news.ycombinator.com/item?id=51155532"
+      },
+      {
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "url": "https://ghost.hack.build",
+        "score": 102,
+        "comments": 31,
+        "discuss_url": "https://news.ycombinator.com/item?id=51156201"
+      },
+      {
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "score": 469,
+        "comments": 423,
+        "discuss_url": "https://news.ycombinator.com/item?id=51147014"
+      },
+      {
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "score": 181,
+        "comments": 84,
+        "discuss_url": "https://news.ycombinator.com/item?id=51154827"
+      },
+      {
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "score": 772,
+        "comments": 247,
+        "discuss_url": "https://news.ycombinator.com/item?id=51148915"
+      },
+      {
+        "title": "3D printing: How we print our own server parts",
+        "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+        "score": 44,
+        "comments": 20,
+        "discuss_url": "https://news.ycombinator.com/item?id=51122560"
+      },
+      {
+        "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+        "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+        "score": 27,
+        "comments": 13,
+        "discuss_url": "https://news.ycombinator.com/item?id=51156396"
+      },
+      {
+        "title": "Vim flaw allows Linux, macOS command execution when opening files",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+        "score": 214,
+        "comments": 61,
+        "discuss_url": "https://news.ycombinator.com/item?id=51092557"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-p563-pq56-fvjc",
+        "cve_id": "CVE-2026-163802",
+        "summary": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-p563-pq56-fvjc"
+      },
+      {
+        "ghsa_id": "GHSA-wwf6-2456-rjmv",
+        "cve_id": "CVE-2026-156503",
+        "summary": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-wwf6-2456-rjmv"
+      },
+      {
+        "ghsa_id": "GHSA-mwm6-q87c-cv66",
+        "cve_id": "CVE-2027-26760",
+        "summary": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-mwm6-q87c-cv66"
+      },
+      {
+        "ghsa_id": "GHSA-x43h-2mw2-rqgh",
+        "cve_id": "CVE-2027-26759",
+        "summary": "AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-x43h-2mw2-rqgh"
+      },
+      {
+        "ghsa_id": "GHSA-42m4-6qh9-h8q8",
+        "cve_id": "CVE-2026-163975",
+        "summary": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login()...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-42m4-6qh9-h8q8"
+      },
+      {
+        "ghsa_id": "GHSA-pqhw-jc48-cx24",
+        "cve_id": "CVE-2026-163973",
+        "summary": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-pqhw-jc48-cx24"
+      }
+    ]
+  },
+  "title": "技术雷达 · 2027-01-02",
+  "text": "技术雷达 · 2027-01-02\n\n开源精选：fursonek/smooth\n\nA bar, home panel, Start and window switcher for Windows 11, written in Rust\n\n今日热议：Stewart Brand has died\n\n安全关注：GHSA-p563-pq56-fvjc A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function...\n\n阅读全文：https://leeeway.github.io/daily-trend-radar/daily/2027-01-02.html",
+  "brief": {
+    "date": "2027-01-02",
+    "url": "https://leeeway.github.io/daily-trend-radar/daily/2027-01-02.html",
+    "repos": [
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 15792,
+        "forks": 1709,
+        "language": "Rust"
+      },
+      {
+        "name": "anomalyco/bloodshot",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stars": 9294,
+        "forks": 615,
+        "language": "C"
+      }
+    ],
+    "stories": [
+      {
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+        "score": 380,
+        "comments": 59,
+        "discuss_url": "https://news.ycombinator.com/item?id=51155532"
+      },
+      {
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "url": "https://ghost.hack.build",
+        "score": 102,
+        "comments": 31,
+        "discuss_url": "https://news.ycombinator.com/item?id=51156201"
+      }
+    ],
+    "advisories": [
+      {
+        "ghsa_id": "GHSA-p563-pq56-fvjc",
+        "cve_id": "CVE-2026-163802",
+        "summary": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function...",
+        "severity": "CRITICAL",
+        "url": "https://github.com/advisories/GHSA-p563-pq56-fvjc"
+      }
+    ],
+    "counts": [
+      8,
+      8,
+      6
+    ]
+  }
+}
